@@ -1,0 +1,9 @@
+pandas
+numpy
+statsmodels
+streamlit
+plotly
+anthropic
+pyarrow
+matplotlib
+pytest
