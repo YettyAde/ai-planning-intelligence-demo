@@ -1,0 +1,663 @@
+{
+ "model": "claude-sonnet-5-5",
+ "created_at": "2026-12-21T21:31:58+00:00",
+ "items": [
+  {
+   "headline": "Home Depot runs short on Large Woodgrain Deck Box for Memorial Day",
+   "paragraph": "The Large Woodgrain Resin Deck Box at Home Depot first runs short the week of May 24, 2027. The gap is 1,587 units, or $123,805 in sales. This is the largest single exposure on the board.",
+   "action": "Place the Home Depot order by April 5, 2027, sized after you review the lift assumption.",
+   "claims": [
+    {
+     "text": "May 24, 2027",
+     "table": "radar",
+     "sku_id": "DB-04",
+     "channel": "Home Depot",
+     "store_id": null,
+     "field": "first_short_week",
+     "value": "2027-05-24"
+    },
+    {
+     "text": "1,587 units",
+     "table": "radar",
+     "sku_id": "DB-04",
+     "channel": "Home Depot",
+     "store_id": null,
+     "field": "shortfall_units",
+     "value": 1587
+    },
+    {
+     "text": "$123,805",
+     "table": "radar",
+     "sku_id": "DB-04",
+     "channel": "Home Depot",
+     "store_id": null,
+     "field": "shortfall_value",
+     "value": 123805
+    },
+    {
+     "text": "April 5, 2027",
+     "table": "radar",
+     "sku_id": "DB-04",
+     "channel": "Home Depot",
+     "store_id": null,
+     "field": "order_by_week",
+     "value": "2027-04-05"
+    }
+   ]
+  },
+  {
+   "headline": "Stackable Storage Bin on Amazon is too late to reorder",
+   "paragraph": "The Stackable Storage Bin on Amazon first runs short January 18, 2027, missing 588 units worth $4,411. The order-by date of November 16, 2026 has already passed, so a normal reorder will not arrive in time.",
+   "action": "Move stock from another channel to Amazon, or expedite part of an open order to cover the gap.",
+   "claims": [
+    {
+     "text": "January 18, 2027",
+     "table": "radar",
+     "sku_id": "SB-01",
+     "channel": "Amazon",
+     "store_id": null,
+     "field": "first_short_week",
+     "value": "2027-01-18"
+    },
+    {
+     "text": "588 units",
+     "table": "radar",
+     "sku_id": "SB-01",
+     "channel": "Amazon",
+     "store_id": null,
+     "field": "shortfall_units",
+     "value": 588
+    },
+    {
+     "text": "$4,411",
+     "table": "radar",
+     "sku_id": "SB-01",
+     "channel": "Amazon",
+     "store_id": null,
+     "field": "shortfall_value",
+     "value": 4411
+    },
+    {
+     "text": "November 16, 2026",
+     "table": "radar",
+     "sku_id": "SB-01",
+     "channel": "Amazon",
+     "store_id": null,
+     "field": "order_by_week",
+     "value": "2026-11-16"
+    }
+   ]
+  },
+  {
+   "headline": "Memorial Day lift plan for the Large Woodgrain Deck Box looks too high",
+   "paragraph": "The Home Depot plan assumes a 100% lift, but the measured lift is 41%, a gap of 59 points. If the real lift is lower than planned, 523 units worth $40,816 would be left over.",
+   "action": "Re-check the Memorial Day lift assumption with Home Depot before sizing the order.",
+   "claims": [
+    {
+     "text": "100% lift",
+     "table": "radar",
+     "sku_id": "DB-04",
+     "channel": "Home Depot",
+     "store_id": null,
+     "field": "planned_lift",
+     "value": 100
+    },
+    {
+     "text": "41%",
+     "table": "radar",
+     "sku_id": "DB-04",
+     "channel": "Home Depot",
+     "store_id": null,
+     "field": "measured_lift",
+     "value": 41
+    },
+    {
+     "text": "59 points",
+     "table": "radar",
+     "sku_id": "DB-04",
+     "channel": "Home Depot",
+     "store_id": null,
+     "field": "lift_gap_points",
+     "value": 59
+    },
+    {
+     "text": "523 units",
+     "table": "radar",
+     "sku_id": "DB-04",
+     "channel": "Home Depot",
+     "store_id": null,
+     "field": "scenario_excess_units",
+     "value": 523
+    },
+    {
+     "text": "$40,816",
+     "table": "radar",
+     "sku_id": "DB-04",
+     "channel": "Home Depot",
+     "store_id": null,
+     "field": "scenario_excess_value",
+     "value": 40816
+    }
+   ]
+  },
+  {
+   "headline": "Choose how to split the Large Woodgrain Deck Box spring build",
+   "paragraph": "Across all channels the need is 6,281 units, and both splits leave 628 units short. Fair share earns $152,913 in margin; margin-first earns $154,305. Margin-first fully supplies Lowe's and keter.com but leaves Home Depot 331 units short, versus 184 under fair share.",
+   "action": "Pick margin-first only if the small margin gain is worth deeper cuts at Home Depot; otherwise stay with fair share.",
+   "claims": [
+    {
+     "text": "6,281 units",
+     "table": "allocation",
+     "sku_id": "DB-04",
+     "channel": "All channels",
+     "store_id": null,
+     "field": "need",
+     "value": 6281
+    },
+    {
+     "text": "628 units short",
+     "table": "allocation",
+     "sku_id": "DB-04",
+     "channel": "All channels",
+     "store_id": null,
+     "field": "fair_share_short",
+     "value": 628
+    },
+    {
+     "text": "628 units short",
+     "table": "allocation",
+     "sku_id": "DB-04",
+     "channel": "All channels",
+     "store_id": null,
+     "field": "margin_first_short",
+     "value": 628
+    },
+    {
+     "text": "$152,913",
+     "table": "allocation",
+     "sku_id": "DB-04",
+     "channel": "All channels",
+     "store_id": null,
+     "field": "fair_share_margin_earned",
+     "value": 152913
+    },
+    {
+     "text": "$154,305",
+     "table": "allocation",
+     "sku_id": "DB-04",
+     "channel": "All channels",
+     "store_id": null,
+     "field": "margin_first_margin_earned",
+     "value": 154305
+    },
+    {
+     "text": "331 units short",
+     "table": "allocation",
+     "sku_id": "DB-04",
+     "channel": "Home Depot",
+     "store_id": null,
+     "field": "margin_first_short",
+     "value": 331
+    },
+    {
+     "text": "184 under fair share",
+     "table": "allocation",
+     "sku_id": "DB-04",
+     "channel": "Home Depot",
+     "store_id": null,
+     "field": "fair_share_short",
+     "value": 184
+    }
+   ]
+  },
+  {
+   "headline": "Four more products need orders placed before they run short",
+   "paragraph": "The Slim Vertical Resin Tool Shed at Lowe's is short 197 units worth $26,542 from April 12, 2027. The Resin Wicker Side Table at Walmart is short 1,423 units worth $27,028 from May 3, 2027. The Resin Adirondack Chair on keter.com is short 254 units, and the Resin Storage Bench Deck Box on Amazon is short 279 units.",
+   "action": "Order the tool shed by February 1, 2027, the chair by March 8, 2027, the bench by March 29, 2027, and the side table by April 5, 2027.",
+   "claims": [
+    {
+     "text": "197 units",
+     "table": "radar",
+     "sku_id": "SH-01",
+     "channel": "Lowe's",
+     "store_id": null,
+     "field": "shortfall_units",
+     "value": 197
+    },
+    {
+     "text": "$26,542",
+     "table": "radar",
+     "sku_id": "SH-01",
+     "channel": "Lowe's",
+     "store_id": null,
+     "field": "shortfall_value",
+     "value": 26542
+    },
+    {
+     "text": "April 12, 2027",
+     "table": "radar",
+     "sku_id": "SH-01",
+     "channel": "Lowe's",
+     "store_id": null,
+     "field": "first_short_week",
+     "value": "2027-04-12"
+    },
+    {
+     "text": "1,423 units",
+     "table": "radar",
+     "sku_id": "PF-02",
+     "channel": "Walmart",
+     "store_id": null,
+     "field": "shortfall_units",
+     "value": 1423
+    },
+    {
+     "text": "$27,028",
+     "table": "radar",
+     "sku_id": "PF-02",
+     "channel": "Walmart",
+     "store_id": null,
+     "field": "shortfall_value",
+     "value": 27028
+    },
+    {
+     "text": "May 3, 2027",
+     "table": "radar",
+     "sku_id": "PF-02",
+     "channel": "Walmart",
+     "store_id": null,
+     "field": "first_short_week",
+     "value": "2027-05-03"
+    },
+    {
+     "text": "254 units",
+     "table": "radar",
+     "sku_id": "PF-01",
+     "channel": "keter.com",
+     "store_id": null,
+     "field": "shortfall_units",
+     "value": 254
+    },
+    {
+     "text": "279 units",
+     "table": "radar",
+     "sku_id": "DB-02",
+     "channel": "Amazon",
+     "store_id": null,
+     "field": "shortfall_units",
+     "value": 279
+    },
+    {
+     "text": "February 1, 2027",
+     "table": "radar",
+     "sku_id": "SH-01",
+     "channel": "Lowe's",
+     "store_id": null,
+     "field": "order_by_week",
+     "value": "2027-02-01"
+    },
+    {
+     "text": "March 8, 2027",
+     "table": "radar",
+     "sku_id": "PF-01",
+     "channel": "keter.com",
+     "store_id": null,
+     "field": "order_by_week",
+     "value": "2027-03-08"
+    },
+    {
+     "text": "March 29, 2027",
+     "table": "radar",
+     "sku_id": "DB-02",
+     "channel": "Amazon",
+     "store_id": null,
+     "field": "order_by_week",
+     "value": "2027-03-29"
+    },
+    {
+     "text": "April 5, 2027",
+     "table": "radar",
+     "sku_id": "PF-02",
+     "channel": "Walmart",
+     "store_id": null,
+     "field": "order_by_week",
+     "value": "2027-04-05"
+    }
+   ]
+  },
+  {
+   "headline": "Four stores run short while their channel totals look fine",
+   "paragraph": "Walmart Orlando runs short on the Heavy-Duty Storage Tote by 498 units from May 17, 2027. Lowe's Houston is short 232 units of the Medium Wicker-Look Deck Box from May 31, 2027. Home Depot Dallas is short 148 units of the Resin Bistro Set from June 7, 2027, and Home Depot Atlanta is short 36 units from June 21, 2027.",
+   "action": "Review the suggested store transfers, shipping by May 10, 2027 to Orlando, May 24, 2027 to Houston, May 31, 2027 to Dallas and June 14, 2027 to Atlanta.",
+   "claims": [
+    {
+     "text": "498 units",
+     "table": "store_radar",
+     "sku_id": "SB-02",
+     "channel": "Walmart",
+     "store_id": "WMT-ORL",
+     "field": "shortfall_units",
+     "value": 498
+    },
+    {
+     "text": "May 17, 2027",
+     "table": "store_radar",
+     "sku_id": "SB-02",
+     "channel": "Walmart",
+     "store_id": "WMT-ORL",
+     "field": "first_short_week",
+     "value": "2027-05-17"
+    },
+    {
+     "text": "232 units",
+     "table": "store_radar",
+     "sku_id": "DB-03",
+     "channel": "Lowe's",
+     "store_id": "LOW-HOU",
+     "field": "shortfall_units",
+     "value": 232
+    },
+    {
+     "text": "May 31, 2027",
+     "table": "store_radar",
+     "sku_id": "DB-03",
+     "channel": "Lowe's",
+     "store_id": "LOW-HOU",
+     "field": "first_short_week",
+     "value": "2027-05-31"
+    },
+    {
+     "text": "148 units",
+     "table": "store_radar",
+     "sku_id": "PF-03",
+     "channel": "Home Depot",
+     "store_id": "HD-DAL",
+     "field": "shortfall_units",
+     "value": 148
+    },
+    {
+     "text": "June 7, 2027",
+     "table": "store_radar",
+     "sku_id": "PF-03",
+     "channel": "Home Depot",
+     "store_id": "HD-DAL",
+     "field": "first_short_week",
+     "value": "2027-06-07"
+    },
+    {
+     "text": "36 units",
+     "table": "store_radar",
+     "sku_id": "PF-03",
+     "channel": "Home Depot",
+     "store_id": "HD-ATL",
+     "field": "shortfall_units",
+     "value": 36
+    },
+    {
+     "text": "June 21, 2027",
+     "table": "store_radar",
+     "sku_id": "PF-03",
+     "channel": "Home Depot",
+     "store_id": "HD-ATL",
+     "field": "first_short_week",
+     "value": "2027-06-21"
+    },
+    {
+     "text": "May 10, 2027",
+     "table": "store_radar",
+     "sku_id": "SB-02",
+     "channel": "Walmart",
+     "store_id": "WMT-ORL",
+     "field": "transfer_ship_by",
+     "value": "2027-05-10"
+    },
+    {
+     "text": "May 24, 2027",
+     "table": "store_radar",
+     "sku_id": "DB-03",
+     "channel": "Lowe's",
+     "store_id": "LOW-HOU",
+     "field": "transfer_ship_by",
+     "value": "2027-05-24"
+    },
+    {
+     "text": "May 31, 2027",
+     "table": "store_radar",
+     "sku_id": "PF-03",
+     "channel": "Home Depot",
+     "store_id": "HD-DAL",
+     "field": "transfer_ship_by",
+     "value": "2027-05-31"
+    },
+    {
+     "text": "June 14, 2027",
+     "table": "store_radar",
+     "sku_id": "PF-03",
+     "channel": "Home Depot",
+     "store_id": "HD-ATL",
+     "field": "transfer_ship_by",
+     "value": "2027-06-14"
+    }
+   ]
+  },
+  {
+   "headline": "Fill rate is 97.9% overall with $275,075 of revenue at risk",
+   "paragraph": "Fill rate is a proxy for on-time-in-full and in-stock, and it is 97.9% across all channels. By channel it is 97.3% at Amazon, 97.4% at Home Depot, 99.5% at Lowe's, 97.8% at Walmart and 96.4% on keter.com. Revenue at risk totals $275,075 at Keter's selling price.",
+   "action": "Tell Marketing that Memorial Day promotions collide with short stock: the Large Woodgrain Resin Deck Box at Home Depot is short 1,206 units, the Resin Wicker Side Table at Walmart 1,423 units, and the Resin Storage Bench Deck Box at Amazon 14 units. The Spring Sale on the Resin Adirondack Chair at keter.com is short 38 units.",
+   "claims": [
+    {
+     "text": "97.9%",
+     "table": "service",
+     "sku_id": null,
+     "channel": "All channels",
+     "store_id": null,
+     "field": "fill_rate",
+     "value": 97.9
+    },
+    {
+     "text": "97.3%",
+     "table": "service",
+     "sku_id": null,
+     "channel": "Amazon",
+     "store_id": null,
+     "field": "fill_rate",
+     "value": 97.3
+    },
+    {
+     "text": "97.4%",
+     "table": "service",
+     "sku_id": null,
+     "channel": "Home Depot",
+     "store_id": null,
+     "field": "fill_rate",
+     "value": 97.4
+    },
+    {
+     "text": "99.5%",
+     "table": "service",
+     "sku_id": null,
+     "channel": "Lowe's",
+     "store_id": null,
+     "field": "fill_rate",
+     "value": 99.5
+    },
+    {
+     "text": "97.8%",
+     "table": "service",
+     "sku_id": null,
+     "channel": "Walmart",
+     "store_id": null,
+     "field": "fill_rate",
+     "value": 97.8
+    },
+    {
+     "text": "96.4%",
+     "table": "service",
+     "sku_id": null,
+     "channel": "keter.com",
+     "store_id": null,
+     "field": "fill_rate",
+     "value": 96.4
+    },
+    {
+     "text": "$275,075",
+     "table": "service",
+     "sku_id": null,
+     "channel": "All channels",
+     "store_id": null,
+     "field": "shortfall_revenue",
+     "value": 275075
+    },
+    {
+     "text": "1,206 units",
+     "table": "promo_conflicts",
+     "sku_id": "DB-04",
+     "channel": "Home Depot",
+     "store_id": null,
+     "field": "memorial_day_units_short",
+     "value": 1206
+    },
+    {
+     "text": "1,423 units",
+     "table": "promo_conflicts",
+     "sku_id": "PF-02",
+     "channel": "Walmart",
+     "store_id": null,
+     "field": "memorial_day_units_short",
+     "value": 1423
+    },
+    {
+     "text": "14 units",
+     "table": "promo_conflicts",
+     "sku_id": "DB-02",
+     "channel": "Amazon",
+     "store_id": null,
+     "field": "memorial_day_units_short",
+     "value": 14
+    },
+    {
+     "text": "38 units",
+     "table": "promo_conflicts",
+     "sku_id": "PF-01",
+     "channel": "keter.com",
+     "store_id": null,
+     "field": "spring_sale_units_short",
+     "value": 38
+    }
+   ]
+  },
+  {
+   "headline": "Oversized open POs leave two products overstocked",
+   "paragraph": "The Resin Garden Shed at Lowe's ends the season with 343 excess units worth $109,844, and the Wheeled Storage Bin at Home Depot with 2,364 excess units worth $49,640. Both come from oversized open POs. Supply peaks at 11.7 weeks for the shed and 22.5 weeks for the bin.",
+   "action": "Ask suppliers to cut or push out both open POs, starting with the garden shed, the larger dollar exposure.",
+   "claims": [
+    {
+     "text": "343 excess units",
+     "table": "radar",
+     "sku_id": "SH-02",
+     "channel": "Lowe's",
+     "store_id": null,
+     "field": "excess_units",
+     "value": 343
+    },
+    {
+     "text": "$109,844",
+     "table": "radar",
+     "sku_id": "SH-02",
+     "channel": "Lowe's",
+     "store_id": null,
+     "field": "excess_value",
+     "value": 109844
+    },
+    {
+     "text": "2,364 excess units",
+     "table": "radar",
+     "sku_id": "SB-03",
+     "channel": "Home Depot",
+     "store_id": null,
+     "field": "excess_units",
+     "value": 2364
+    },
+    {
+     "text": "$49,640",
+     "table": "radar",
+     "sku_id": "SB-03",
+     "channel": "Home Depot",
+     "store_id": null,
+     "field": "excess_value",
+     "value": 49640
+    },
+    {
+     "text": "11.7 weeks",
+     "table": "radar",
+     "sku_id": "SH-02",
+     "channel": "Lowe's",
+     "store_id": null,
+     "field": "max_weeks_of_supply",
+     "value": 11.7
+    },
+    {
+     "text": "22.5 weeks",
+     "table": "radar",
+     "sku_id": "SB-03",
+     "channel": "Home Depot",
+     "store_id": null,
+     "field": "max_weeks_of_supply",
+     "value": 22.5
+    }
+   ]
+  },
+  {
+   "headline": "Forecast beats naive, but Walmart overrides run too high",
+   "paragraph": "The average forecast error is 16.5%, against 21% for naive, which repeats last year's sales. In promotion weeks the gap widens, with 15.3% versus 32.6% for naive. Planner overrides at Walmart carry a bias of 13.7%, meaning they run too high.",
+   "action": "Review recent Walmart overrides and require a reason before adding uplift on top of the forecast.",
+   "claims": [
+    {
+     "text": "16.5%",
+     "table": "accuracy",
+     "sku_id": null,
+     "channel": "All channels",
+     "store_id": null,
+     "field": "forecast_wape",
+     "value": 16.5
+    },
+    {
+     "text": "21%",
+     "table": "accuracy",
+     "sku_id": null,
+     "channel": "All channels",
+     "store_id": null,
+     "field": "naive_wape",
+     "value": 21
+    },
+    {
+     "text": "15.3%",
+     "table": "accuracy",
+     "sku_id": null,
+     "channel": "All channels",
+     "store_id": null,
+     "field": "promo_weeks_forecast_wape",
+     "value": 15.3
+    },
+    {
+     "text": "32.6%",
+     "table": "accuracy",
+     "sku_id": null,
+     "channel": "All channels",
+     "store_id": null,
+     "field": "promo_weeks_naive_wape",
+     "value": 32.6
+    },
+    {
+     "text": "13.7%",
+     "table": "override_bias",
+     "sku_id": null,
+     "channel": "Walmart",
+     "store_id": null,
+     "field": "bias",
+     "value": 13.7
+    }
+   ]
+  }
+ ]
+}
