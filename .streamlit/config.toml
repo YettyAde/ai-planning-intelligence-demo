@@ -1,0 +1,60 @@
+[server]
+port = 5000
+address = "0.0.0.0"
+headless = true
+# Both stay on. Replit's preview frame loads the app from its own address, so they do not block it.
+enableCORS = true
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+
+[theme]
+base = "light"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, sans-serif"
+primaryColor = "#141413"
+# White so that tables draw as white cards. app.py paints the page behind them #F6F5F2.
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#141413"
+borderColor = "#E8E6E1"
+linkColor = "#141413"
+baseRadius = "8px"
+showWidgetBorder = true
+headingFontSizes = ["1.75rem", "1.2rem", "1.05rem"]
+metricValueFontSize = "1.75rem"
+dataframeBorderColor = "#E8E6E1"
+dataframeHeaderBackgroundColor = "#FFFFFF"
+dataframeHeaderTextColor = "#6E6C67"
+chartCategoricalColors = ["#141413", "#C2521A", "#6E6C67", "#5B3FD1"]
+chartSequentialColors = ["#FDEBDD", "#FDEBDD", "#FAD0B0", "#FAD0B0", "#F5A877", "#F5A877", "#EC7C3C", "#EC7C3C", "#C2521A", "#C2521A"]
+redColor = "#DC3C3D"
+redBackgroundColor = "#FCE5E5"
+redTextColor = "#DC3C3D"
+greenColor = "#006C10"
+greenBackgroundColor = "#E6F2E7"
+greenTextColor = "#006C10"
+violetColor = "#5B3FD1"
+violetBackgroundColor = "#EEEAFD"
+violetTextColor = "#5B3FD1"
+orangeColor = "#EC7C3C"
+orangeBackgroundColor = "#FDEBDD"
+orangeTextColor = "#141413"
+yellowColor = "#EC7C3C"
+yellowBackgroundColor = "#FDEBDD"
+yellowTextColor = "#141413"
+# Streamlit paints information boxes blue by default; this theme has no blue.
+blueColor = "#6E6C67"
+blueBackgroundColor = "#E8E6E1"
+blueTextColor = "#141413"
+grayColor = "#6E6C67"
+grayTextColor = "#6E6C67"
+
+[theme.sidebar]
+backgroundColor = "#1E2228"
+secondaryBackgroundColor = "#2E333B"
+textColor = "#F4F3F0"
+borderColor = "#2E333B"
