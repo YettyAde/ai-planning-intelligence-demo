@@ -1,0 +1,12 @@
+store_id,store_name,channel,metro,region
+HD-ATL,Home Depot Atlanta,Home Depot,Atlanta,South
+HD-DAL,Home Depot Dallas,Home Depot,Dallas,South
+HD-CHI,Home Depot Chicago,Home Depot,Chicago,North
+HD-PHL,Home Depot Philadelphia,Home Depot,Philadelphia,North
+LOW-CLT,Lowe's Charlotte,Lowe's,Charlotte,South
+LOW-HOU,Lowe's Houston,Lowe's,Houston,South
+LOW-CMH,Lowe's Columbus,Lowe's,Columbus,North
+LOW-BOS,Lowe's Boston,Lowe's,Boston,North
+WMT-ORL,Walmart Orlando,Walmart,Orlando,South
+WMT-DEN,Walmart Denver,Walmart,Denver,North
+WMT-MSP,Walmart Minneapolis,Walmart,Minneapolis,North

@@ -1,0 +1,16 @@
+sku_id,name,family,unit_cost,case_pack,lead_time_weeks
+DB-01,"Compact Resin Deck Box, 55 gal",Deck boxes,32.0,2,4
+DB-02,"Resin Storage Bench Deck Box, 70 gal",Deck boxes,46.0,2,9
+DB-03,"Medium Wicker-Look Deck Box, 100 gal",Deck boxes,54.0,2,8
+DB-04,"Large Woodgrain Resin Deck Box, 150 gal",Deck boxes,78.0,1,7
+DB-05,"Extra-Large Resin Deck Box, 230 gal",Deck boxes,118.0,1,7
+SH-01,"Slim Vertical Resin Tool Shed, 4 x 2 ft",Sheds,135.0,1,10
+SH-02,"Resin Garden Shed, 6 x 5 ft",Sheds,320.0,1,4
+SH-03,"Resin Storage Shed, 8 x 8 ft",Sheds,540.0,1,8
+PF-01,Resin Adirondack Chair,Patio furniture,41.0,4,5
+PF-02,Resin Wicker Side Table,Patio furniture,19.0,4,4
+PF-03,3-Piece Resin Bistro Set,Patio furniture,72.0,1,7
+PF-04,4-Piece Resin Wicker Conversation Set,Patio furniture,190.0,1,10
+SB-01,"Stackable Storage Bin, 12 gal",Storage bins,7.5,12,9
+SB-02,"Heavy-Duty Storage Tote, 27 gal",Storage bins,12.0,6,9
+SB-03,"Wheeled Storage Bin, 45 gal",Storage bins,21.0,4,9

@@ -1,0 +1,59 @@
+sku_id,channel,margin_per_unit,committed_min_pct
+DB-01,Lowe's,9.83,0.85
+DB-01,Walmart,10.66,0.81
+DB-01,Amazon,10.81,0.81
+DB-02,Home Depot,13.66,0.85
+DB-02,Walmart,13.59,0.82
+DB-02,Amazon,15.03,0.8
+DB-02,keter.com,29.97,0.0
+DB-03,Home Depot,18.06,0.81
+DB-03,Lowe's,19.86,0.82
+DB-03,Walmart,20.01,0.84
+DB-03,Amazon,20.21,0.83
+DB-03,keter.com,44.44,0.0
+DB-04,Home Depot,25.03,0.82
+DB-04,Lowe's,26.52,0.84
+DB-04,Walmart,25.59,0.85
+DB-04,Amazon,24.32,0.81
+DB-04,keter.com,60.87,0.0
+DB-05,Home Depot,41.09,0.81
+DB-05,Lowe's,41.05,0.8
+DB-05,Amazon,39.4,0.83
+DB-05,keter.com,81.56,0.0
+SH-01,Lowe's,44.61,0.81
+SH-01,Walmart,45.08,0.85
+SH-01,Amazon,42.69,0.8
+SH-02,Home Depot,107.8,0.82
+SH-02,Lowe's,115.24,0.81
+SH-02,Walmart,108.88,0.82
+SH-02,keter.com,272.08,0.0
+SH-03,Home Depot,168.39,0.84
+SH-03,Lowe's,168.27,0.8
+SH-03,Amazon,167.65,0.81
+SH-03,keter.com,363.82,0.0
+PF-01,Home Depot,12.86,0.8
+PF-01,Lowe's,13.01,0.84
+PF-01,Walmart,12.78,0.85
+PF-01,keter.com,30.21,0.0
+PF-02,Home Depot,5.96,0.84
+PF-02,Lowe's,5.76,0.85
+PF-02,Walmart,5.77,0.83
+PF-02,Amazon,6.19,0.8
+PF-03,Home Depot,24.82,0.83
+PF-03,Walmart,22.78,0.84
+PF-03,Amazon,25.25,0.81
+PF-03,keter.com,52.0,0.0
+PF-04,Home Depot,63.3,0.83
+PF-04,Lowe's,64.72,0.83
+PF-04,Amazon,66.4,0.84
+PF-04,keter.com,153.93,0.0
+SB-01,Home Depot,2.42,0.83
+SB-01,Walmart,2.64,0.84
+SB-01,Amazon,2.53,0.85
+SB-02,Lowe's,4.27,0.83
+SB-02,Walmart,4.33,0.84
+SB-02,Amazon,4.21,0.84
+SB-03,Home Depot,7.65,0.83
+SB-03,Lowe's,7.49,0.81
+SB-03,Walmart,7.4,0.84
+SB-03,keter.com,15.56,0.0

@@ -1,0 +1,6631 @@
+{
+ "events": [
+  {
+   "event_id": "HD-SBF-2024",
+   "sku_id": "DB-02",
+   "channel": "Home Depot",
+   "true_lift": 0.721,
+   "true_dip": 0.132
+  },
+  {
+   "event_id": "HD-SBF-2024",
+   "sku_id": "DB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.709,
+   "true_dip": 0.105
+  },
+  {
+   "event_id": "HD-SBF-2024",
+   "sku_id": "DB-04",
+   "channel": "Home Depot",
+   "true_lift": 0.652,
+   "true_dip": 0.113
+  },
+  {
+   "event_id": "HD-SBF-2024",
+   "sku_id": "DB-05",
+   "channel": "Home Depot",
+   "true_lift": 0.683,
+   "true_dip": 0.147
+  },
+  {
+   "event_id": "HD-SBF-2024",
+   "sku_id": "PF-01",
+   "channel": "Home Depot",
+   "true_lift": 0.515,
+   "true_dip": 0.147
+  },
+  {
+   "event_id": "HD-SBF-2024",
+   "sku_id": "PF-02",
+   "channel": "Home Depot",
+   "true_lift": 0.477,
+   "true_dip": 0.097
+  },
+  {
+   "event_id": "HD-SBF-2024",
+   "sku_id": "PF-03",
+   "channel": "Home Depot",
+   "true_lift": 0.543,
+   "true_dip": 0.098
+  },
+  {
+   "event_id": "HD-SBF-2024",
+   "sku_id": "PF-04",
+   "channel": "Home Depot",
+   "true_lift": 0.465,
+   "true_dip": 0.094
+  },
+  {
+   "event_id": "HD-SBF-2024",
+   "sku_id": "SB-01",
+   "channel": "Home Depot",
+   "true_lift": 0.547,
+   "true_dip": 0.13
+  },
+  {
+   "event_id": "HD-SBF-2024",
+   "sku_id": "SB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.53,
+   "true_dip": 0.118
+  },
+  {
+   "event_id": "HD-SBF-2024",
+   "sku_id": "SH-02",
+   "channel": "Home Depot",
+   "true_lift": 0.711,
+   "true_dip": 0.069
+  },
+  {
+   "event_id": "HD-SBF-2024",
+   "sku_id": "SH-03",
+   "channel": "Home Depot",
+   "true_lift": 0.739,
+   "true_dip": 0.065
+  },
+  {
+   "event_id": "LOW-SBF-2024",
+   "sku_id": "DB-01",
+   "channel": "Lowe's",
+   "true_lift": 0.375,
+   "true_dip": 0.114
+  },
+  {
+   "event_id": "LOW-SBF-2024",
+   "sku_id": "DB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.435,
+   "true_dip": 0.126
+  },
+  {
+   "event_id": "LOW-SBF-2024",
+   "sku_id": "DB-04",
+   "channel": "Lowe's",
+   "true_lift": 0.451,
+   "true_dip": 0.104
+  },
+  {
+   "event_id": "LOW-SBF-2024",
+   "sku_id": "DB-05",
+   "channel": "Lowe's",
+   "true_lift": 0.469,
+   "true_dip": 0.098
+  },
+  {
+   "event_id": "LOW-SBF-2024",
+   "sku_id": "PF-01",
+   "channel": "Lowe's",
+   "true_lift": 0.489,
+   "true_dip": 0.142
+  },
+  {
+   "event_id": "LOW-SBF-2024",
+   "sku_id": "PF-02",
+   "channel": "Lowe's",
+   "true_lift": 0.527,
+   "true_dip": 0.084
+  },
+  {
+   "event_id": "LOW-SBF-2024",
+   "sku_id": "PF-04",
+   "channel": "Lowe's",
+   "true_lift": 0.555,
+   "true_dip": 0.143
+  },
+  {
+   "event_id": "LOW-SBF-2024",
+   "sku_id": "SB-02",
+   "channel": "Lowe's",
+   "true_lift": 0.272,
+   "true_dip": 0.11
+  },
+  {
+   "event_id": "LOW-SBF-2024",
+   "sku_id": "SB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.25,
+   "true_dip": 0.12
+  },
+  {
+   "event_id": "LOW-SBF-2024",
+   "sku_id": "SH-01",
+   "channel": "Lowe's",
+   "true_lift": 0.674,
+   "true_dip": 0.1
+  },
+  {
+   "event_id": "LOW-SBF-2024",
+   "sku_id": "SH-02",
+   "channel": "Lowe's",
+   "true_lift": 0.65,
+   "true_dip": 0.135
+  },
+  {
+   "event_id": "LOW-SBF-2024",
+   "sku_id": "SH-03",
+   "channel": "Lowe's",
+   "true_lift": 0.613,
+   "true_dip": 0.103
+  },
+  {
+   "event_id": "WMT-SBF-2024",
+   "sku_id": "DB-01",
+   "channel": "Walmart",
+   "true_lift": 0.425,
+   "true_dip": 0.15
+  },
+  {
+   "event_id": "WMT-SBF-2024",
+   "sku_id": "DB-02",
+   "channel": "Walmart",
+   "true_lift": 0.433,
+   "true_dip": 0.092
+  },
+  {
+   "event_id": "WMT-SBF-2024",
+   "sku_id": "DB-03",
+   "channel": "Walmart",
+   "true_lift": 0.582,
+   "true_dip": 0.148
+  },
+  {
+   "event_id": "WMT-SBF-2024",
+   "sku_id": "DB-04",
+   "channel": "Walmart",
+   "true_lift": 0.48,
+   "true_dip": 0.129
+  },
+  {
+   "event_id": "WMT-SBF-2024",
+   "sku_id": "PF-01",
+   "channel": "Walmart",
+   "true_lift": 0.294,
+   "true_dip": 0.1
+  },
+  {
+   "event_id": "WMT-SBF-2024",
+   "sku_id": "PF-02",
+   "channel": "Walmart",
+   "true_lift": 0.337,
+   "true_dip": 0.149
+  },
+  {
+   "event_id": "WMT-SBF-2024",
+   "sku_id": "PF-03",
+   "channel": "Walmart",
+   "true_lift": 0.354,
+   "true_dip": 0.123
+  },
+  {
+   "event_id": "WMT-SBF-2024",
+   "sku_id": "SB-01",
+   "channel": "Walmart",
+   "true_lift": 0.674,
+   "true_dip": 0.096
+  },
+  {
+   "event_id": "WMT-SBF-2024",
+   "sku_id": "SB-02",
+   "channel": "Walmart",
+   "true_lift": 0.66,
+   "true_dip": 0.117
+  },
+  {
+   "event_id": "WMT-SBF-2024",
+   "sku_id": "SB-03",
+   "channel": "Walmart",
+   "true_lift": 0.591,
+   "true_dip": 0.133
+  },
+  {
+   "event_id": "WMT-SBF-2024",
+   "sku_id": "SH-01",
+   "channel": "Walmart",
+   "true_lift": 0.362,
+   "true_dip": 0.116
+  },
+  {
+   "event_id": "WMT-SBF-2024",
+   "sku_id": "SH-02",
+   "channel": "Walmart",
+   "true_lift": 0.304,
+   "true_dip": 0.068
+  },
+  {
+   "event_id": "KTR-SPR-2024",
+   "sku_id": "DB-02",
+   "channel": "keter.com",
+   "true_lift": 0.339,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2024",
+   "sku_id": "DB-03",
+   "channel": "keter.com",
+   "true_lift": 0.304,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2024",
+   "sku_id": "DB-04",
+   "channel": "keter.com",
+   "true_lift": 0.312,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2024",
+   "sku_id": "DB-05",
+   "channel": "keter.com",
+   "true_lift": 0.335,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2024",
+   "sku_id": "PF-01",
+   "channel": "keter.com",
+   "true_lift": 0.465,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2024",
+   "sku_id": "PF-03",
+   "channel": "keter.com",
+   "true_lift": 0.458,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2024",
+   "sku_id": "PF-04",
+   "channel": "keter.com",
+   "true_lift": 0.5,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2024",
+   "sku_id": "SB-03",
+   "channel": "keter.com",
+   "true_lift": 0.305,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2024",
+   "sku_id": "SH-02",
+   "channel": "keter.com",
+   "true_lift": 0.27,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2024",
+   "sku_id": "SH-03",
+   "channel": "keter.com",
+   "true_lift": 0.281,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "WMT-MEM-2024",
+   "sku_id": "DB-01",
+   "channel": "Walmart",
+   "true_lift": 0.584,
+   "true_dip": 0.131
+  },
+  {
+   "event_id": "WMT-MEM-2024",
+   "sku_id": "DB-02",
+   "channel": "Walmart",
+   "true_lift": 0.586,
+   "true_dip": 0.1
+  },
+  {
+   "event_id": "WMT-MEM-2024",
+   "sku_id": "DB-03",
+   "channel": "Walmart",
+   "true_lift": 0.611,
+   "true_dip": 0.108
+  },
+  {
+   "event_id": "WMT-MEM-2024",
+   "sku_id": "DB-04",
+   "channel": "Walmart",
+   "true_lift": 0.609,
+   "true_dip": 0.069
+  },
+  {
+   "event_id": "WMT-MEM-2024",
+   "sku_id": "PF-01",
+   "channel": "Walmart",
+   "true_lift": 0.473,
+   "true_dip": 0.143
+  },
+  {
+   "event_id": "WMT-MEM-2024",
+   "sku_id": "PF-02",
+   "channel": "Walmart",
+   "true_lift": 0.463,
+   "true_dip": 0.095
+  },
+  {
+   "event_id": "WMT-MEM-2024",
+   "sku_id": "PF-03",
+   "channel": "Walmart",
+   "true_lift": 0.531,
+   "true_dip": 0.116
+  },
+  {
+   "event_id": "WMT-MEM-2024",
+   "sku_id": "SB-01",
+   "channel": "Walmart",
+   "true_lift": 0.25,
+   "true_dip": 0.085
+  },
+  {
+   "event_id": "WMT-MEM-2024",
+   "sku_id": "SB-02",
+   "channel": "Walmart",
+   "true_lift": 0.276,
+   "true_dip": 0.067
+  },
+  {
+   "event_id": "WMT-MEM-2024",
+   "sku_id": "SB-03",
+   "channel": "Walmart",
+   "true_lift": 0.317,
+   "true_dip": 0.071
+  },
+  {
+   "event_id": "WMT-MEM-2024",
+   "sku_id": "SH-01",
+   "channel": "Walmart",
+   "true_lift": 0.422,
+   "true_dip": 0.109
+  },
+  {
+   "event_id": "WMT-MEM-2024",
+   "sku_id": "SH-02",
+   "channel": "Walmart",
+   "true_lift": 0.427,
+   "true_dip": 0.093
+  },
+  {
+   "event_id": "AMZ-MEM-2024",
+   "sku_id": "DB-01",
+   "channel": "Amazon",
+   "true_lift": 0.563,
+   "true_dip": 0.125
+  },
+  {
+   "event_id": "AMZ-MEM-2024",
+   "sku_id": "DB-02",
+   "channel": "Amazon",
+   "true_lift": 0.636,
+   "true_dip": 0.132
+  },
+  {
+   "event_id": "AMZ-MEM-2024",
+   "sku_id": "DB-03",
+   "channel": "Amazon",
+   "true_lift": 0.583,
+   "true_dip": 0.068
+  },
+  {
+   "event_id": "AMZ-MEM-2024",
+   "sku_id": "DB-04",
+   "channel": "Amazon",
+   "true_lift": 0.599,
+   "true_dip": 0.074
+  },
+  {
+   "event_id": "AMZ-MEM-2024",
+   "sku_id": "PF-02",
+   "channel": "Amazon",
+   "true_lift": 0.638,
+   "true_dip": 0.08
+  },
+  {
+   "event_id": "AMZ-MEM-2024",
+   "sku_id": "PF-03",
+   "channel": "Amazon",
+   "true_lift": 0.555,
+   "true_dip": 0.126
+  },
+  {
+   "event_id": "AMZ-MEM-2024",
+   "sku_id": "SB-01",
+   "channel": "Amazon",
+   "true_lift": 0.304,
+   "true_dip": 0.114
+  },
+  {
+   "event_id": "AMZ-MEM-2024",
+   "sku_id": "SB-02",
+   "channel": "Amazon",
+   "true_lift": 0.255,
+   "true_dip": 0.111
+  },
+  {
+   "event_id": "AMZ-MEM-2024",
+   "sku_id": "SH-01",
+   "channel": "Amazon",
+   "true_lift": 0.716,
+   "true_dip": 0.077
+  },
+  {
+   "event_id": "HD-MEM-2024",
+   "sku_id": "DB-02",
+   "channel": "Home Depot",
+   "true_lift": 0.617,
+   "true_dip": 0.102
+  },
+  {
+   "event_id": "HD-MEM-2024",
+   "sku_id": "DB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.578,
+   "true_dip": 0.066
+  },
+  {
+   "event_id": "HD-MEM-2024",
+   "sku_id": "DB-04",
+   "channel": "Home Depot",
+   "true_lift": 0.562,
+   "true_dip": 0.149
+  },
+  {
+   "event_id": "HD-MEM-2024",
+   "sku_id": "DB-05",
+   "channel": "Home Depot",
+   "true_lift": 0.587,
+   "true_dip": 0.139
+  },
+  {
+   "event_id": "HD-MEM-2024",
+   "sku_id": "PF-01",
+   "channel": "Home Depot",
+   "true_lift": 0.707,
+   "true_dip": 0.076
+  },
+  {
+   "event_id": "HD-MEM-2024",
+   "sku_id": "PF-02",
+   "channel": "Home Depot",
+   "true_lift": 0.641,
+   "true_dip": 0.062
+  },
+  {
+   "event_id": "HD-MEM-2024",
+   "sku_id": "PF-03",
+   "channel": "Home Depot",
+   "true_lift": 0.759,
+   "true_dip": 0.068
+  },
+  {
+   "event_id": "HD-MEM-2024",
+   "sku_id": "PF-04",
+   "channel": "Home Depot",
+   "true_lift": 0.748,
+   "true_dip": 0.07
+  },
+  {
+   "event_id": "HD-MEM-2024",
+   "sku_id": "SB-01",
+   "channel": "Home Depot",
+   "true_lift": 0.764,
+   "true_dip": 0.147
+  },
+  {
+   "event_id": "HD-MEM-2024",
+   "sku_id": "SB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.8,
+   "true_dip": 0.051
+  },
+  {
+   "event_id": "HD-MEM-2024",
+   "sku_id": "SH-02",
+   "channel": "Home Depot",
+   "true_lift": 0.493,
+   "true_dip": 0.082
+  },
+  {
+   "event_id": "HD-MEM-2024",
+   "sku_id": "SH-03",
+   "channel": "Home Depot",
+   "true_lift": 0.506,
+   "true_dip": 0.087
+  },
+  {
+   "event_id": "LOW-MEM-2024",
+   "sku_id": "DB-01",
+   "channel": "Lowe's",
+   "true_lift": 0.426,
+   "true_dip": 0.093
+  },
+  {
+   "event_id": "LOW-MEM-2024",
+   "sku_id": "DB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.481,
+   "true_dip": 0.06
+  },
+  {
+   "event_id": "LOW-MEM-2024",
+   "sku_id": "DB-04",
+   "channel": "Lowe's",
+   "true_lift": 0.411,
+   "true_dip": 0.057
+  },
+  {
+   "event_id": "LOW-MEM-2024",
+   "sku_id": "DB-05",
+   "channel": "Lowe's",
+   "true_lift": 0.406,
+   "true_dip": 0.081
+  },
+  {
+   "event_id": "LOW-MEM-2024",
+   "sku_id": "PF-01",
+   "channel": "Lowe's",
+   "true_lift": 0.304,
+   "true_dip": 0.136
+  },
+  {
+   "event_id": "LOW-MEM-2024",
+   "sku_id": "PF-02",
+   "channel": "Lowe's",
+   "true_lift": 0.305,
+   "true_dip": 0.099
+  },
+  {
+   "event_id": "LOW-MEM-2024",
+   "sku_id": "PF-04",
+   "channel": "Lowe's",
+   "true_lift": 0.25,
+   "true_dip": 0.128
+  },
+  {
+   "event_id": "LOW-MEM-2024",
+   "sku_id": "SB-02",
+   "channel": "Lowe's",
+   "true_lift": 0.429,
+   "true_dip": 0.082
+  },
+  {
+   "event_id": "LOW-MEM-2024",
+   "sku_id": "SB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.379,
+   "true_dip": 0.118
+  },
+  {
+   "event_id": "LOW-MEM-2024",
+   "sku_id": "SH-01",
+   "channel": "Lowe's",
+   "true_lift": 0.405,
+   "true_dip": 0.088
+  },
+  {
+   "event_id": "LOW-MEM-2024",
+   "sku_id": "SH-02",
+   "channel": "Lowe's",
+   "true_lift": 0.457,
+   "true_dip": 0.071
+  },
+  {
+   "event_id": "LOW-MEM-2024",
+   "sku_id": "SH-03",
+   "channel": "Lowe's",
+   "true_lift": 0.437,
+   "true_dip": 0.092
+  },
+  {
+   "event_id": "KTR-MEM-2024",
+   "sku_id": "DB-02",
+   "channel": "keter.com",
+   "true_lift": 0.364,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2024",
+   "sku_id": "DB-03",
+   "channel": "keter.com",
+   "true_lift": 0.432,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2024",
+   "sku_id": "DB-04",
+   "channel": "keter.com",
+   "true_lift": 0.335,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2024",
+   "sku_id": "DB-05",
+   "channel": "keter.com",
+   "true_lift": 0.389,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2024",
+   "sku_id": "PF-01",
+   "channel": "keter.com",
+   "true_lift": 0.369,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2024",
+   "sku_id": "PF-03",
+   "channel": "keter.com",
+   "true_lift": 0.323,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2024",
+   "sku_id": "PF-04",
+   "channel": "keter.com",
+   "true_lift": 0.399,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2024",
+   "sku_id": "SB-03",
+   "channel": "keter.com",
+   "true_lift": 0.395,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2024",
+   "sku_id": "SH-02",
+   "channel": "keter.com",
+   "true_lift": 0.345,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2024",
+   "sku_id": "SH-03",
+   "channel": "keter.com",
+   "true_lift": 0.335,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "AMZ-JUL-2024",
+   "sku_id": "DB-01",
+   "channel": "Amazon",
+   "true_lift": 0.443,
+   "true_dip": 0.072
+  },
+  {
+   "event_id": "AMZ-JUL-2024",
+   "sku_id": "DB-02",
+   "channel": "Amazon",
+   "true_lift": 0.399,
+   "true_dip": 0.054
+  },
+  {
+   "event_id": "AMZ-JUL-2024",
+   "sku_id": "DB-03",
+   "channel": "Amazon",
+   "true_lift": 0.493,
+   "true_dip": 0.128
+  },
+  {
+   "event_id": "AMZ-JUL-2024",
+   "sku_id": "DB-04",
+   "channel": "Amazon",
+   "true_lift": 0.517,
+   "true_dip": 0.135
+  },
+  {
+   "event_id": "AMZ-JUL-2024",
+   "sku_id": "PF-02",
+   "channel": "Amazon",
+   "true_lift": 0.431,
+   "true_dip": 0.112
+  },
+  {
+   "event_id": "AMZ-JUL-2024",
+   "sku_id": "PF-03",
+   "channel": "Amazon",
+   "true_lift": 0.393,
+   "true_dip": 0.128
+  },
+  {
+   "event_id": "AMZ-JUL-2024",
+   "sku_id": "SB-01",
+   "channel": "Amazon",
+   "true_lift": 0.431,
+   "true_dip": 0.094
+  },
+  {
+   "event_id": "AMZ-JUL-2024",
+   "sku_id": "SB-02",
+   "channel": "Amazon",
+   "true_lift": 0.388,
+   "true_dip": 0.124
+  },
+  {
+   "event_id": "AMZ-JUL-2024",
+   "sku_id": "SH-01",
+   "channel": "Amazon",
+   "true_lift": 0.25,
+   "true_dip": 0.055
+  },
+  {
+   "event_id": "HD-JUL-2024",
+   "sku_id": "DB-02",
+   "channel": "Home Depot",
+   "true_lift": 0.476,
+   "true_dip": 0.113
+  },
+  {
+   "event_id": "HD-JUL-2024",
+   "sku_id": "DB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.415,
+   "true_dip": 0.07
+  },
+  {
+   "event_id": "HD-JUL-2024",
+   "sku_id": "DB-04",
+   "channel": "Home Depot",
+   "true_lift": 0.474,
+   "true_dip": 0.063
+  },
+  {
+   "event_id": "HD-JUL-2024",
+   "sku_id": "DB-05",
+   "channel": "Home Depot",
+   "true_lift": 0.489,
+   "true_dip": 0.123
+  },
+  {
+   "event_id": "HD-JUL-2024",
+   "sku_id": "PF-01",
+   "channel": "Home Depot",
+   "true_lift": 0.743,
+   "true_dip": 0.145
+  },
+  {
+   "event_id": "HD-JUL-2024",
+   "sku_id": "PF-02",
+   "channel": "Home Depot",
+   "true_lift": 0.719,
+   "true_dip": 0.06
+  },
+  {
+   "event_id": "HD-JUL-2024",
+   "sku_id": "PF-03",
+   "channel": "Home Depot",
+   "true_lift": 0.73,
+   "true_dip": 0.107
+  },
+  {
+   "event_id": "HD-JUL-2024",
+   "sku_id": "PF-04",
+   "channel": "Home Depot",
+   "true_lift": 0.626,
+   "true_dip": 0.126
+  },
+  {
+   "event_id": "HD-JUL-2024",
+   "sku_id": "SB-01",
+   "channel": "Home Depot",
+   "true_lift": 0.542,
+   "true_dip": 0.11
+  },
+  {
+   "event_id": "HD-JUL-2024",
+   "sku_id": "SB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.501,
+   "true_dip": 0.062
+  },
+  {
+   "event_id": "HD-JUL-2024",
+   "sku_id": "SH-02",
+   "channel": "Home Depot",
+   "true_lift": 0.8,
+   "true_dip": 0.064
+  },
+  {
+   "event_id": "HD-JUL-2024",
+   "sku_id": "SH-03",
+   "channel": "Home Depot",
+   "true_lift": 0.753,
+   "true_dip": 0.109
+  },
+  {
+   "event_id": "LOW-JUL-2024",
+   "sku_id": "DB-01",
+   "channel": "Lowe's",
+   "true_lift": 0.623,
+   "true_dip": 0.089
+  },
+  {
+   "event_id": "LOW-JUL-2024",
+   "sku_id": "DB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.567,
+   "true_dip": 0.108
+  },
+  {
+   "event_id": "LOW-JUL-2024",
+   "sku_id": "DB-04",
+   "channel": "Lowe's",
+   "true_lift": 0.524,
+   "true_dip": 0.144
+  },
+  {
+   "event_id": "LOW-JUL-2024",
+   "sku_id": "DB-05",
+   "channel": "Lowe's",
+   "true_lift": 0.533,
+   "true_dip": 0.088
+  },
+  {
+   "event_id": "LOW-JUL-2024",
+   "sku_id": "PF-01",
+   "channel": "Lowe's",
+   "true_lift": 0.8,
+   "true_dip": 0.07
+  },
+  {
+   "event_id": "LOW-JUL-2024",
+   "sku_id": "PF-02",
+   "channel": "Lowe's",
+   "true_lift": 0.746,
+   "true_dip": 0.097
+  },
+  {
+   "event_id": "LOW-JUL-2024",
+   "sku_id": "PF-04",
+   "channel": "Lowe's",
+   "true_lift": 0.798,
+   "true_dip": 0.098
+  },
+  {
+   "event_id": "LOW-JUL-2024",
+   "sku_id": "SB-02",
+   "channel": "Lowe's",
+   "true_lift": 0.8,
+   "true_dip": 0.1
+  },
+  {
+   "event_id": "LOW-JUL-2024",
+   "sku_id": "SB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.722,
+   "true_dip": 0.079
+  },
+  {
+   "event_id": "LOW-JUL-2024",
+   "sku_id": "SH-01",
+   "channel": "Lowe's",
+   "true_lift": 0.371,
+   "true_dip": 0.066
+  },
+  {
+   "event_id": "LOW-JUL-2024",
+   "sku_id": "SH-02",
+   "channel": "Lowe's",
+   "true_lift": 0.377,
+   "true_dip": 0.145
+  },
+  {
+   "event_id": "LOW-JUL-2024",
+   "sku_id": "SH-03",
+   "channel": "Lowe's",
+   "true_lift": 0.321,
+   "true_dip": 0.125
+  },
+  {
+   "event_id": "WMT-JUL-2024",
+   "sku_id": "DB-01",
+   "channel": "Walmart",
+   "true_lift": 0.299,
+   "true_dip": 0.096
+  },
+  {
+   "event_id": "WMT-JUL-2024",
+   "sku_id": "DB-02",
+   "channel": "Walmart",
+   "true_lift": 0.25,
+   "true_dip": 0.089
+  },
+  {
+   "event_id": "WMT-JUL-2024",
+   "sku_id": "DB-03",
+   "channel": "Walmart",
+   "true_lift": 0.3,
+   "true_dip": 0.128
+  },
+  {
+   "event_id": "WMT-JUL-2024",
+   "sku_id": "DB-04",
+   "channel": "Walmart",
+   "true_lift": 0.25,
+   "true_dip": 0.111
+  },
+  {
+   "event_id": "WMT-JUL-2024",
+   "sku_id": "PF-01",
+   "channel": "Walmart",
+   "true_lift": 0.768,
+   "true_dip": 0.074
+  },
+  {
+   "event_id": "WMT-JUL-2024",
+   "sku_id": "PF-02",
+   "channel": "Walmart",
+   "true_lift": 0.732,
+   "true_dip": 0.056
+  },
+  {
+   "event_id": "WMT-JUL-2024",
+   "sku_id": "PF-03",
+   "channel": "Walmart",
+   "true_lift": 0.722,
+   "true_dip": 0.141
+  },
+  {
+   "event_id": "WMT-JUL-2024",
+   "sku_id": "SB-01",
+   "channel": "Walmart",
+   "true_lift": 0.386,
+   "true_dip": 0.07
+  },
+  {
+   "event_id": "WMT-JUL-2024",
+   "sku_id": "SB-02",
+   "channel": "Walmart",
+   "true_lift": 0.343,
+   "true_dip": 0.136
+  },
+  {
+   "event_id": "WMT-JUL-2024",
+   "sku_id": "SB-03",
+   "channel": "Walmart",
+   "true_lift": 0.41,
+   "true_dip": 0.059
+  },
+  {
+   "event_id": "WMT-JUL-2024",
+   "sku_id": "SH-01",
+   "channel": "Walmart",
+   "true_lift": 0.778,
+   "true_dip": 0.071
+  },
+  {
+   "event_id": "WMT-JUL-2024",
+   "sku_id": "SH-02",
+   "channel": "Walmart",
+   "true_lift": 0.8,
+   "true_dip": 0.102
+  },
+  {
+   "event_id": "HD-LAB-2024",
+   "sku_id": "DB-02",
+   "channel": "Home Depot",
+   "true_lift": 0.676,
+   "true_dip": 0.148
+  },
+  {
+   "event_id": "HD-LAB-2024",
+   "sku_id": "DB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.635,
+   "true_dip": 0.112
+  },
+  {
+   "event_id": "HD-LAB-2024",
+   "sku_id": "DB-04",
+   "channel": "Home Depot",
+   "true_lift": 0.709,
+   "true_dip": 0.121
+  },
+  {
+   "event_id": "HD-LAB-2024",
+   "sku_id": "DB-05",
+   "channel": "Home Depot",
+   "true_lift": 0.727,
+   "true_dip": 0.068
+  },
+  {
+   "event_id": "HD-LAB-2024",
+   "sku_id": "PF-01",
+   "channel": "Home Depot",
+   "true_lift": 0.715,
+   "true_dip": 0.108
+  },
+  {
+   "event_id": "HD-LAB-2024",
+   "sku_id": "PF-02",
+   "channel": "Home Depot",
+   "true_lift": 0.705,
+   "true_dip": 0.144
+  },
+  {
+   "event_id": "HD-LAB-2024",
+   "sku_id": "PF-03",
+   "channel": "Home Depot",
+   "true_lift": 0.678,
+   "true_dip": 0.09
+  },
+  {
+   "event_id": "HD-LAB-2024",
+   "sku_id": "PF-04",
+   "channel": "Home Depot",
+   "true_lift": 0.741,
+   "true_dip": 0.063
+  },
+  {
+   "event_id": "HD-LAB-2024",
+   "sku_id": "SB-01",
+   "channel": "Home Depot",
+   "true_lift": 0.284,
+   "true_dip": 0.093
+  },
+  {
+   "event_id": "HD-LAB-2024",
+   "sku_id": "SB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.291,
+   "true_dip": 0.091
+  },
+  {
+   "event_id": "HD-LAB-2024",
+   "sku_id": "SH-02",
+   "channel": "Home Depot",
+   "true_lift": 0.675,
+   "true_dip": 0.128
+  },
+  {
+   "event_id": "HD-LAB-2024",
+   "sku_id": "SH-03",
+   "channel": "Home Depot",
+   "true_lift": 0.71,
+   "true_dip": 0.065
+  },
+  {
+   "event_id": "LOW-LAB-2024",
+   "sku_id": "DB-01",
+   "channel": "Lowe's",
+   "true_lift": 0.423,
+   "true_dip": 0.125
+  },
+  {
+   "event_id": "LOW-LAB-2024",
+   "sku_id": "DB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.459,
+   "true_dip": 0.142
+  },
+  {
+   "event_id": "LOW-LAB-2024",
+   "sku_id": "DB-04",
+   "channel": "Lowe's",
+   "true_lift": 0.402,
+   "true_dip": 0.05
+  },
+  {
+   "event_id": "LOW-LAB-2024",
+   "sku_id": "DB-05",
+   "channel": "Lowe's",
+   "true_lift": 0.388,
+   "true_dip": 0.056
+  },
+  {
+   "event_id": "LOW-LAB-2024",
+   "sku_id": "PF-01",
+   "channel": "Lowe's",
+   "true_lift": 0.261,
+   "true_dip": 0.097
+  },
+  {
+   "event_id": "LOW-LAB-2024",
+   "sku_id": "PF-02",
+   "channel": "Lowe's",
+   "true_lift": 0.296,
+   "true_dip": 0.068
+  },
+  {
+   "event_id": "LOW-LAB-2024",
+   "sku_id": "PF-04",
+   "channel": "Lowe's",
+   "true_lift": 0.307,
+   "true_dip": 0.054
+  },
+  {
+   "event_id": "LOW-LAB-2024",
+   "sku_id": "SB-02",
+   "channel": "Lowe's",
+   "true_lift": 0.716,
+   "true_dip": 0.125
+  },
+  {
+   "event_id": "LOW-LAB-2024",
+   "sku_id": "SB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.797,
+   "true_dip": 0.116
+  },
+  {
+   "event_id": "LOW-LAB-2024",
+   "sku_id": "SH-01",
+   "channel": "Lowe's",
+   "true_lift": 0.589,
+   "true_dip": 0.065
+  },
+  {
+   "event_id": "LOW-LAB-2024",
+   "sku_id": "SH-02",
+   "channel": "Lowe's",
+   "true_lift": 0.548,
+   "true_dip": 0.142
+  },
+  {
+   "event_id": "LOW-LAB-2024",
+   "sku_id": "SH-03",
+   "channel": "Lowe's",
+   "true_lift": 0.513,
+   "true_dip": 0.096
+  },
+  {
+   "event_id": "KTR-LAB-2024",
+   "sku_id": "DB-02",
+   "channel": "keter.com",
+   "true_lift": 0.5,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2024",
+   "sku_id": "DB-03",
+   "channel": "keter.com",
+   "true_lift": 0.5,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2024",
+   "sku_id": "DB-04",
+   "channel": "keter.com",
+   "true_lift": 0.477,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2024",
+   "sku_id": "DB-05",
+   "channel": "keter.com",
+   "true_lift": 0.469,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2024",
+   "sku_id": "PF-01",
+   "channel": "keter.com",
+   "true_lift": 0.418,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2024",
+   "sku_id": "PF-03",
+   "channel": "keter.com",
+   "true_lift": 0.395,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2024",
+   "sku_id": "PF-04",
+   "channel": "keter.com",
+   "true_lift": 0.389,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2024",
+   "sku_id": "SB-03",
+   "channel": "keter.com",
+   "true_lift": 0.268,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2024",
+   "sku_id": "SH-02",
+   "channel": "keter.com",
+   "true_lift": 0.473,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2024",
+   "sku_id": "SH-03",
+   "channel": "keter.com",
+   "true_lift": 0.47,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "AMZ-LAB-2024",
+   "sku_id": "DB-01",
+   "channel": "Amazon",
+   "true_lift": 0.478,
+   "true_dip": 0.121
+  },
+  {
+   "event_id": "AMZ-LAB-2024",
+   "sku_id": "DB-02",
+   "channel": "Amazon",
+   "true_lift": 0.476,
+   "true_dip": 0.103
+  },
+  {
+   "event_id": "AMZ-LAB-2024",
+   "sku_id": "DB-03",
+   "channel": "Amazon",
+   "true_lift": 0.546,
+   "true_dip": 0.114
+  },
+  {
+   "event_id": "AMZ-LAB-2024",
+   "sku_id": "DB-04",
+   "channel": "Amazon",
+   "true_lift": 0.511,
+   "true_dip": 0.131
+  },
+  {
+   "event_id": "AMZ-LAB-2024",
+   "sku_id": "PF-02",
+   "channel": "Amazon",
+   "true_lift": 0.347,
+   "true_dip": 0.142
+  },
+  {
+   "event_id": "AMZ-LAB-2024",
+   "sku_id": "PF-03",
+   "channel": "Amazon",
+   "true_lift": 0.366,
+   "true_dip": 0.071
+  },
+  {
+   "event_id": "AMZ-LAB-2024",
+   "sku_id": "SB-01",
+   "channel": "Amazon",
+   "true_lift": 0.732,
+   "true_dip": 0.057
+  },
+  {
+   "event_id": "AMZ-LAB-2024",
+   "sku_id": "SB-02",
+   "channel": "Amazon",
+   "true_lift": 0.767,
+   "true_dip": 0.063
+  },
+  {
+   "event_id": "AMZ-LAB-2024",
+   "sku_id": "SH-01",
+   "channel": "Amazon",
+   "true_lift": 0.599,
+   "true_dip": 0.064
+  },
+  {
+   "event_id": "HD-SBF-2025",
+   "sku_id": "DB-02",
+   "channel": "Home Depot",
+   "true_lift": 0.454,
+   "true_dip": 0.121
+  },
+  {
+   "event_id": "HD-SBF-2025",
+   "sku_id": "DB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.43,
+   "true_dip": 0.107
+  },
+  {
+   "event_id": "HD-SBF-2025",
+   "sku_id": "DB-04",
+   "channel": "Home Depot",
+   "true_lift": 0.431,
+   "true_dip": 0.117
+  },
+  {
+   "event_id": "HD-SBF-2025",
+   "sku_id": "DB-05",
+   "channel": "Home Depot",
+   "true_lift": 0.481,
+   "true_dip": 0.126
+  },
+  {
+   "event_id": "HD-SBF-2025",
+   "sku_id": "PF-01",
+   "channel": "Home Depot",
+   "true_lift": 0.394,
+   "true_dip": 0.135
+  },
+  {
+   "event_id": "HD-SBF-2025",
+   "sku_id": "PF-02",
+   "channel": "Home Depot",
+   "true_lift": 0.315,
+   "true_dip": 0.078
+  },
+  {
+   "event_id": "HD-SBF-2025",
+   "sku_id": "PF-03",
+   "channel": "Home Depot",
+   "true_lift": 0.366,
+   "true_dip": 0.106
+  },
+  {
+   "event_id": "HD-SBF-2025",
+   "sku_id": "PF-04",
+   "channel": "Home Depot",
+   "true_lift": 0.366,
+   "true_dip": 0.091
+  },
+  {
+   "event_id": "HD-SBF-2025",
+   "sku_id": "SB-01",
+   "channel": "Home Depot",
+   "true_lift": 0.708,
+   "true_dip": 0.052
+  },
+  {
+   "event_id": "HD-SBF-2025",
+   "sku_id": "SB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.675,
+   "true_dip": 0.096
+  },
+  {
+   "event_id": "HD-SBF-2025",
+   "sku_id": "SH-02",
+   "channel": "Home Depot",
+   "true_lift": 0.724,
+   "true_dip": 0.106
+  },
+  {
+   "event_id": "HD-SBF-2025",
+   "sku_id": "SH-03",
+   "channel": "Home Depot",
+   "true_lift": 0.749,
+   "true_dip": 0.094
+  },
+  {
+   "event_id": "LOW-SBF-2025",
+   "sku_id": "DB-01",
+   "channel": "Lowe's",
+   "true_lift": 0.327,
+   "true_dip": 0.14
+  },
+  {
+   "event_id": "LOW-SBF-2025",
+   "sku_id": "DB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.25,
+   "true_dip": 0.128
+  },
+  {
+   "event_id": "LOW-SBF-2025",
+   "sku_id": "DB-04",
+   "channel": "Lowe's",
+   "true_lift": 0.25,
+   "true_dip": 0.123
+  },
+  {
+   "event_id": "LOW-SBF-2025",
+   "sku_id": "DB-05",
+   "channel": "Lowe's",
+   "true_lift": 0.25,
+   "true_dip": 0.115
+  },
+  {
+   "event_id": "LOW-SBF-2025",
+   "sku_id": "PF-01",
+   "channel": "Lowe's",
+   "true_lift": 0.779,
+   "true_dip": 0.096
+  },
+  {
+   "event_id": "LOW-SBF-2025",
+   "sku_id": "PF-02",
+   "channel": "Lowe's",
+   "true_lift": 0.729,
+   "true_dip": 0.129
+  },
+  {
+   "event_id": "LOW-SBF-2025",
+   "sku_id": "PF-04",
+   "channel": "Lowe's",
+   "true_lift": 0.8,
+   "true_dip": 0.13
+  },
+  {
+   "event_id": "LOW-SBF-2025",
+   "sku_id": "SB-02",
+   "channel": "Lowe's",
+   "true_lift": 0.712,
+   "true_dip": 0.054
+  },
+  {
+   "event_id": "LOW-SBF-2025",
+   "sku_id": "SB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.623,
+   "true_dip": 0.061
+  },
+  {
+   "event_id": "LOW-SBF-2025",
+   "sku_id": "SH-01",
+   "channel": "Lowe's",
+   "true_lift": 0.699,
+   "true_dip": 0.079
+  },
+  {
+   "event_id": "LOW-SBF-2025",
+   "sku_id": "SH-02",
+   "channel": "Lowe's",
+   "true_lift": 0.708,
+   "true_dip": 0.085
+  },
+  {
+   "event_id": "LOW-SBF-2025",
+   "sku_id": "SH-03",
+   "channel": "Lowe's",
+   "true_lift": 0.569,
+   "true_dip": 0.128
+  },
+  {
+   "event_id": "WMT-SBF-2025",
+   "sku_id": "DB-01",
+   "channel": "Walmart",
+   "true_lift": 0.749,
+   "true_dip": 0.099
+  },
+  {
+   "event_id": "WMT-SBF-2025",
+   "sku_id": "DB-02",
+   "channel": "Walmart",
+   "true_lift": 0.68,
+   "true_dip": 0.138
+  },
+  {
+   "event_id": "WMT-SBF-2025",
+   "sku_id": "DB-03",
+   "channel": "Walmart",
+   "true_lift": 0.735,
+   "true_dip": 0.103
+  },
+  {
+   "event_id": "WMT-SBF-2025",
+   "sku_id": "DB-04",
+   "channel": "Walmart",
+   "true_lift": 0.65,
+   "true_dip": 0.05
+  },
+  {
+   "event_id": "WMT-SBF-2025",
+   "sku_id": "PF-01",
+   "channel": "Walmart",
+   "true_lift": 0.46,
+   "true_dip": 0.132
+  },
+  {
+   "event_id": "WMT-SBF-2025",
+   "sku_id": "PF-02",
+   "channel": "Walmart",
+   "true_lift": 0.459,
+   "true_dip": 0.059
+  },
+  {
+   "event_id": "WMT-SBF-2025",
+   "sku_id": "PF-03",
+   "channel": "Walmart",
+   "true_lift": 0.463,
+   "true_dip": 0.076
+  },
+  {
+   "event_id": "WMT-SBF-2025",
+   "sku_id": "SB-01",
+   "channel": "Walmart",
+   "true_lift": 0.471,
+   "true_dip": 0.125
+  },
+  {
+   "event_id": "WMT-SBF-2025",
+   "sku_id": "SB-02",
+   "channel": "Walmart",
+   "true_lift": 0.539,
+   "true_dip": 0.072
+  },
+  {
+   "event_id": "WMT-SBF-2025",
+   "sku_id": "SB-03",
+   "channel": "Walmart",
+   "true_lift": 0.448,
+   "true_dip": 0.062
+  },
+  {
+   "event_id": "WMT-SBF-2025",
+   "sku_id": "SH-01",
+   "channel": "Walmart",
+   "true_lift": 0.743,
+   "true_dip": 0.053
+  },
+  {
+   "event_id": "WMT-SBF-2025",
+   "sku_id": "SH-02",
+   "channel": "Walmart",
+   "true_lift": 0.762,
+   "true_dip": 0.067
+  },
+  {
+   "event_id": "KTR-SPR-2025",
+   "sku_id": "DB-02",
+   "channel": "keter.com",
+   "true_lift": 0.2,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2025",
+   "sku_id": "DB-03",
+   "channel": "keter.com",
+   "true_lift": 0.215,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2025",
+   "sku_id": "DB-04",
+   "channel": "keter.com",
+   "true_lift": 0.248,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2025",
+   "sku_id": "DB-05",
+   "channel": "keter.com",
+   "true_lift": 0.235,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2025",
+   "sku_id": "PF-01",
+   "channel": "keter.com",
+   "true_lift": 0.34,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2025",
+   "sku_id": "PF-03",
+   "channel": "keter.com",
+   "true_lift": 0.399,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2025",
+   "sku_id": "PF-04",
+   "channel": "keter.com",
+   "true_lift": 0.373,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2025",
+   "sku_id": "SB-03",
+   "channel": "keter.com",
+   "true_lift": 0.418,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2025",
+   "sku_id": "SH-02",
+   "channel": "keter.com",
+   "true_lift": 0.388,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2025",
+   "sku_id": "SH-03",
+   "channel": "keter.com",
+   "true_lift": 0.421,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "HD-MEM-2025",
+   "sku_id": "DB-02",
+   "channel": "Home Depot",
+   "true_lift": 0.333,
+   "true_dip": 0.119
+  },
+  {
+   "event_id": "HD-MEM-2025",
+   "sku_id": "DB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.366,
+   "true_dip": 0.13
+  },
+  {
+   "event_id": "HD-MEM-2025",
+   "sku_id": "DB-04",
+   "channel": "Home Depot",
+   "true_lift": 0.452,
+   "true_dip": 0.063
+  },
+  {
+   "event_id": "HD-MEM-2025",
+   "sku_id": "DB-05",
+   "channel": "Home Depot",
+   "true_lift": 0.396,
+   "true_dip": 0.099
+  },
+  {
+   "event_id": "HD-MEM-2025",
+   "sku_id": "PF-01",
+   "channel": "Home Depot",
+   "true_lift": 0.312,
+   "true_dip": 0.064
+  },
+  {
+   "event_id": "HD-MEM-2025",
+   "sku_id": "PF-02",
+   "channel": "Home Depot",
+   "true_lift": 0.314,
+   "true_dip": 0.11
+  },
+  {
+   "event_id": "HD-MEM-2025",
+   "sku_id": "PF-03",
+   "channel": "Home Depot",
+   "true_lift": 0.271,
+   "true_dip": 0.097
+  },
+  {
+   "event_id": "HD-MEM-2025",
+   "sku_id": "PF-04",
+   "channel": "Home Depot",
+   "true_lift": 0.281,
+   "true_dip": 0.061
+  },
+  {
+   "event_id": "HD-MEM-2025",
+   "sku_id": "SB-01",
+   "channel": "Home Depot",
+   "true_lift": 0.25,
+   "true_dip": 0.073
+  },
+  {
+   "event_id": "HD-MEM-2025",
+   "sku_id": "SB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.25,
+   "true_dip": 0.137
+  },
+  {
+   "event_id": "HD-MEM-2025",
+   "sku_id": "SH-02",
+   "channel": "Home Depot",
+   "true_lift": 0.409,
+   "true_dip": 0.079
+  },
+  {
+   "event_id": "HD-MEM-2025",
+   "sku_id": "SH-03",
+   "channel": "Home Depot",
+   "true_lift": 0.36,
+   "true_dip": 0.106
+  },
+  {
+   "event_id": "LOW-MEM-2025",
+   "sku_id": "DB-01",
+   "channel": "Lowe's",
+   "true_lift": 0.562,
+   "true_dip": 0.121
+  },
+  {
+   "event_id": "LOW-MEM-2025",
+   "sku_id": "DB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.61,
+   "true_dip": 0.064
+  },
+  {
+   "event_id": "LOW-MEM-2025",
+   "sku_id": "DB-04",
+   "channel": "Lowe's",
+   "true_lift": 0.619,
+   "true_dip": 0.069
+  },
+  {
+   "event_id": "LOW-MEM-2025",
+   "sku_id": "DB-05",
+   "channel": "Lowe's",
+   "true_lift": 0.64,
+   "true_dip": 0.112
+  },
+  {
+   "event_id": "LOW-MEM-2025",
+   "sku_id": "PF-01",
+   "channel": "Lowe's",
+   "true_lift": 0.379,
+   "true_dip": 0.142
+  },
+  {
+   "event_id": "LOW-MEM-2025",
+   "sku_id": "PF-02",
+   "channel": "Lowe's",
+   "true_lift": 0.374,
+   "true_dip": 0.148
+  },
+  {
+   "event_id": "LOW-MEM-2025",
+   "sku_id": "PF-04",
+   "channel": "Lowe's",
+   "true_lift": 0.46,
+   "true_dip": 0.082
+  },
+  {
+   "event_id": "LOW-MEM-2025",
+   "sku_id": "SB-02",
+   "channel": "Lowe's",
+   "true_lift": 0.413,
+   "true_dip": 0.072
+  },
+  {
+   "event_id": "LOW-MEM-2025",
+   "sku_id": "SB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.413,
+   "true_dip": 0.058
+  },
+  {
+   "event_id": "LOW-MEM-2025",
+   "sku_id": "SH-01",
+   "channel": "Lowe's",
+   "true_lift": 0.703,
+   "true_dip": 0.109
+  },
+  {
+   "event_id": "LOW-MEM-2025",
+   "sku_id": "SH-02",
+   "channel": "Lowe's",
+   "true_lift": 0.588,
+   "true_dip": 0.135
+  },
+  {
+   "event_id": "LOW-MEM-2025",
+   "sku_id": "SH-03",
+   "channel": "Lowe's",
+   "true_lift": 0.734,
+   "true_dip": 0.127
+  },
+  {
+   "event_id": "KTR-MEM-2025",
+   "sku_id": "DB-02",
+   "channel": "keter.com",
+   "true_lift": 0.5,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2025",
+   "sku_id": "DB-03",
+   "channel": "keter.com",
+   "true_lift": 0.456,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2025",
+   "sku_id": "DB-04",
+   "channel": "keter.com",
+   "true_lift": 0.439,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2025",
+   "sku_id": "DB-05",
+   "channel": "keter.com",
+   "true_lift": 0.484,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2025",
+   "sku_id": "PF-01",
+   "channel": "keter.com",
+   "true_lift": 0.285,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2025",
+   "sku_id": "PF-03",
+   "channel": "keter.com",
+   "true_lift": 0.29,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2025",
+   "sku_id": "PF-04",
+   "channel": "keter.com",
+   "true_lift": 0.261,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2025",
+   "sku_id": "SB-03",
+   "channel": "keter.com",
+   "true_lift": 0.374,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2025",
+   "sku_id": "SH-02",
+   "channel": "keter.com",
+   "true_lift": 0.48,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2025",
+   "sku_id": "SH-03",
+   "channel": "keter.com",
+   "true_lift": 0.454,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "AMZ-MEM-2025",
+   "sku_id": "DB-01",
+   "channel": "Amazon",
+   "true_lift": 0.321,
+   "true_dip": 0.052
+  },
+  {
+   "event_id": "AMZ-MEM-2025",
+   "sku_id": "DB-02",
+   "channel": "Amazon",
+   "true_lift": 0.25,
+   "true_dip": 0.091
+  },
+  {
+   "event_id": "AMZ-MEM-2025",
+   "sku_id": "DB-03",
+   "channel": "Amazon",
+   "true_lift": 0.29,
+   "true_dip": 0.134
+  },
+  {
+   "event_id": "AMZ-MEM-2025",
+   "sku_id": "DB-04",
+   "channel": "Amazon",
+   "true_lift": 0.358,
+   "true_dip": 0.129
+  },
+  {
+   "event_id": "AMZ-MEM-2025",
+   "sku_id": "PF-02",
+   "channel": "Amazon",
+   "true_lift": 0.762,
+   "true_dip": 0.09
+  },
+  {
+   "event_id": "AMZ-MEM-2025",
+   "sku_id": "PF-03",
+   "channel": "Amazon",
+   "true_lift": 0.768,
+   "true_dip": 0.144
+  },
+  {
+   "event_id": "AMZ-MEM-2025",
+   "sku_id": "SB-01",
+   "channel": "Amazon",
+   "true_lift": 0.454,
+   "true_dip": 0.08
+  },
+  {
+   "event_id": "AMZ-MEM-2025",
+   "sku_id": "SB-02",
+   "channel": "Amazon",
+   "true_lift": 0.541,
+   "true_dip": 0.056
+  },
+  {
+   "event_id": "AMZ-MEM-2025",
+   "sku_id": "SH-01",
+   "channel": "Amazon",
+   "true_lift": 0.65,
+   "true_dip": 0.137
+  },
+  {
+   "event_id": "WMT-MEM-2025",
+   "sku_id": "DB-01",
+   "channel": "Walmart",
+   "true_lift": 0.382,
+   "true_dip": 0.11
+  },
+  {
+   "event_id": "WMT-MEM-2025",
+   "sku_id": "DB-02",
+   "channel": "Walmart",
+   "true_lift": 0.439,
+   "true_dip": 0.145
+  },
+  {
+   "event_id": "WMT-MEM-2025",
+   "sku_id": "DB-03",
+   "channel": "Walmart",
+   "true_lift": 0.4,
+   "true_dip": 0.108
+  },
+  {
+   "event_id": "WMT-MEM-2025",
+   "sku_id": "DB-04",
+   "channel": "Walmart",
+   "true_lift": 0.416,
+   "true_dip": 0.118
+  },
+  {
+   "event_id": "WMT-MEM-2025",
+   "sku_id": "PF-01",
+   "channel": "Walmart",
+   "true_lift": 0.665,
+   "true_dip": 0.083
+  },
+  {
+   "event_id": "WMT-MEM-2025",
+   "sku_id": "PF-02",
+   "channel": "Walmart",
+   "true_lift": 0.662,
+   "true_dip": 0.107
+  },
+  {
+   "event_id": "WMT-MEM-2025",
+   "sku_id": "PF-03",
+   "channel": "Walmart",
+   "true_lift": 0.669,
+   "true_dip": 0.127
+  },
+  {
+   "event_id": "WMT-MEM-2025",
+   "sku_id": "SB-01",
+   "channel": "Walmart",
+   "true_lift": 0.467,
+   "true_dip": 0.147
+  },
+  {
+   "event_id": "WMT-MEM-2025",
+   "sku_id": "SB-02",
+   "channel": "Walmart",
+   "true_lift": 0.489,
+   "true_dip": 0.069
+  },
+  {
+   "event_id": "WMT-MEM-2025",
+   "sku_id": "SB-03",
+   "channel": "Walmart",
+   "true_lift": 0.514,
+   "true_dip": 0.087
+  },
+  {
+   "event_id": "WMT-MEM-2025",
+   "sku_id": "SH-01",
+   "channel": "Walmart",
+   "true_lift": 0.677,
+   "true_dip": 0.124
+  },
+  {
+   "event_id": "WMT-MEM-2025",
+   "sku_id": "SH-02",
+   "channel": "Walmart",
+   "true_lift": 0.576,
+   "true_dip": 0.097
+  },
+  {
+   "event_id": "AMZ-JUL-2025",
+   "sku_id": "DB-01",
+   "channel": "Amazon",
+   "true_lift": 0.287,
+   "true_dip": 0.074
+  },
+  {
+   "event_id": "AMZ-JUL-2025",
+   "sku_id": "DB-02",
+   "channel": "Amazon",
+   "true_lift": 0.307,
+   "true_dip": 0.108
+  },
+  {
+   "event_id": "AMZ-JUL-2025",
+   "sku_id": "DB-03",
+   "channel": "Amazon",
+   "true_lift": 0.298,
+   "true_dip": 0.141
+  },
+  {
+   "event_id": "AMZ-JUL-2025",
+   "sku_id": "DB-04",
+   "channel": "Amazon",
+   "true_lift": 0.356,
+   "true_dip": 0.118
+  },
+  {
+   "event_id": "AMZ-JUL-2025",
+   "sku_id": "PF-02",
+   "channel": "Amazon",
+   "true_lift": 0.647,
+   "true_dip": 0.142
+  },
+  {
+   "event_id": "AMZ-JUL-2025",
+   "sku_id": "PF-03",
+   "channel": "Amazon",
+   "true_lift": 0.8,
+   "true_dip": 0.114
+  },
+  {
+   "event_id": "AMZ-JUL-2025",
+   "sku_id": "SB-01",
+   "channel": "Amazon",
+   "true_lift": 0.404,
+   "true_dip": 0.059
+  },
+  {
+   "event_id": "AMZ-JUL-2025",
+   "sku_id": "SB-02",
+   "channel": "Amazon",
+   "true_lift": 0.341,
+   "true_dip": 0.078
+  },
+  {
+   "event_id": "AMZ-JUL-2025",
+   "sku_id": "SH-01",
+   "channel": "Amazon",
+   "true_lift": 0.25,
+   "true_dip": 0.13
+  },
+  {
+   "event_id": "HD-JUL-2025",
+   "sku_id": "DB-02",
+   "channel": "Home Depot",
+   "true_lift": 0.641,
+   "true_dip": 0.117
+  },
+  {
+   "event_id": "HD-JUL-2025",
+   "sku_id": "DB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.65,
+   "true_dip": 0.126
+  },
+  {
+   "event_id": "HD-JUL-2025",
+   "sku_id": "DB-04",
+   "channel": "Home Depot",
+   "true_lift": 0.618,
+   "true_dip": 0.081
+  },
+  {
+   "event_id": "HD-JUL-2025",
+   "sku_id": "DB-05",
+   "channel": "Home Depot",
+   "true_lift": 0.601,
+   "true_dip": 0.144
+  },
+  {
+   "event_id": "HD-JUL-2025",
+   "sku_id": "PF-01",
+   "channel": "Home Depot",
+   "true_lift": 0.311,
+   "true_dip": 0.149
+  },
+  {
+   "event_id": "HD-JUL-2025",
+   "sku_id": "PF-02",
+   "channel": "Home Depot",
+   "true_lift": 0.312,
+   "true_dip": 0.062
+  },
+  {
+   "event_id": "HD-JUL-2025",
+   "sku_id": "PF-03",
+   "channel": "Home Depot",
+   "true_lift": 0.371,
+   "true_dip": 0.062
+  },
+  {
+   "event_id": "HD-JUL-2025",
+   "sku_id": "PF-04",
+   "channel": "Home Depot",
+   "true_lift": 0.342,
+   "true_dip": 0.051
+  },
+  {
+   "event_id": "HD-JUL-2025",
+   "sku_id": "SB-01",
+   "channel": "Home Depot",
+   "true_lift": 0.577,
+   "true_dip": 0.08
+  },
+  {
+   "event_id": "HD-JUL-2025",
+   "sku_id": "SB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.461,
+   "true_dip": 0.08
+  },
+  {
+   "event_id": "HD-JUL-2025",
+   "sku_id": "SH-02",
+   "channel": "Home Depot",
+   "true_lift": 0.62,
+   "true_dip": 0.123
+  },
+  {
+   "event_id": "HD-JUL-2025",
+   "sku_id": "SH-03",
+   "channel": "Home Depot",
+   "true_lift": 0.633,
+   "true_dip": 0.128
+  },
+  {
+   "event_id": "LOW-JUL-2025",
+   "sku_id": "DB-01",
+   "channel": "Lowe's",
+   "true_lift": 0.452,
+   "true_dip": 0.148
+  },
+  {
+   "event_id": "LOW-JUL-2025",
+   "sku_id": "DB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.396,
+   "true_dip": 0.064
+  },
+  {
+   "event_id": "LOW-JUL-2025",
+   "sku_id": "DB-04",
+   "channel": "Lowe's",
+   "true_lift": 0.492,
+   "true_dip": 0.06
+  },
+  {
+   "event_id": "LOW-JUL-2025",
+   "sku_id": "DB-05",
+   "channel": "Lowe's",
+   "true_lift": 0.374,
+   "true_dip": 0.104
+  },
+  {
+   "event_id": "LOW-JUL-2025",
+   "sku_id": "PF-01",
+   "channel": "Lowe's",
+   "true_lift": 0.694,
+   "true_dip": 0.071
+  },
+  {
+   "event_id": "LOW-JUL-2025",
+   "sku_id": "PF-02",
+   "channel": "Lowe's",
+   "true_lift": 0.665,
+   "true_dip": 0.14
+  },
+  {
+   "event_id": "LOW-JUL-2025",
+   "sku_id": "PF-04",
+   "channel": "Lowe's",
+   "true_lift": 0.639,
+   "true_dip": 0.135
+  },
+  {
+   "event_id": "LOW-JUL-2025",
+   "sku_id": "SB-02",
+   "channel": "Lowe's",
+   "true_lift": 0.385,
+   "true_dip": 0.095
+  },
+  {
+   "event_id": "LOW-JUL-2025",
+   "sku_id": "SB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.39,
+   "true_dip": 0.135
+  },
+  {
+   "event_id": "LOW-JUL-2025",
+   "sku_id": "SH-01",
+   "channel": "Lowe's",
+   "true_lift": 0.399,
+   "true_dip": 0.066
+  },
+  {
+   "event_id": "LOW-JUL-2025",
+   "sku_id": "SH-02",
+   "channel": "Lowe's",
+   "true_lift": 0.457,
+   "true_dip": 0.124
+  },
+  {
+   "event_id": "LOW-JUL-2025",
+   "sku_id": "SH-03",
+   "channel": "Lowe's",
+   "true_lift": 0.434,
+   "true_dip": 0.09
+  },
+  {
+   "event_id": "WMT-JUL-2025",
+   "sku_id": "DB-01",
+   "channel": "Walmart",
+   "true_lift": 0.8,
+   "true_dip": 0.127
+  },
+  {
+   "event_id": "WMT-JUL-2025",
+   "sku_id": "DB-02",
+   "channel": "Walmart",
+   "true_lift": 0.792,
+   "true_dip": 0.082
+  },
+  {
+   "event_id": "WMT-JUL-2025",
+   "sku_id": "DB-03",
+   "channel": "Walmart",
+   "true_lift": 0.8,
+   "true_dip": 0.093
+  },
+  {
+   "event_id": "WMT-JUL-2025",
+   "sku_id": "DB-04",
+   "channel": "Walmart",
+   "true_lift": 0.8,
+   "true_dip": 0.067
+  },
+  {
+   "event_id": "WMT-JUL-2025",
+   "sku_id": "PF-01",
+   "channel": "Walmart",
+   "true_lift": 0.342,
+   "true_dip": 0.099
+  },
+  {
+   "event_id": "WMT-JUL-2025",
+   "sku_id": "PF-02",
+   "channel": "Walmart",
+   "true_lift": 0.405,
+   "true_dip": 0.057
+  },
+  {
+   "event_id": "WMT-JUL-2025",
+   "sku_id": "PF-03",
+   "channel": "Walmart",
+   "true_lift": 0.304,
+   "true_dip": 0.114
+  },
+  {
+   "event_id": "WMT-JUL-2025",
+   "sku_id": "SB-01",
+   "channel": "Walmart",
+   "true_lift": 0.482,
+   "true_dip": 0.097
+  },
+  {
+   "event_id": "WMT-JUL-2025",
+   "sku_id": "SB-02",
+   "channel": "Walmart",
+   "true_lift": 0.458,
+   "true_dip": 0.056
+  },
+  {
+   "event_id": "WMT-JUL-2025",
+   "sku_id": "SB-03",
+   "channel": "Walmart",
+   "true_lift": 0.49,
+   "true_dip": 0.128
+  },
+  {
+   "event_id": "WMT-JUL-2025",
+   "sku_id": "SH-01",
+   "channel": "Walmart",
+   "true_lift": 0.487,
+   "true_dip": 0.061
+  },
+  {
+   "event_id": "WMT-JUL-2025",
+   "sku_id": "SH-02",
+   "channel": "Walmart",
+   "true_lift": 0.432,
+   "true_dip": 0.101
+  },
+  {
+   "event_id": "HD-LAB-2025",
+   "sku_id": "DB-02",
+   "channel": "Home Depot",
+   "true_lift": 0.315,
+   "true_dip": 0.092
+  },
+  {
+   "event_id": "HD-LAB-2025",
+   "sku_id": "DB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.437,
+   "true_dip": 0.107
+  },
+  {
+   "event_id": "HD-LAB-2025",
+   "sku_id": "DB-04",
+   "channel": "Home Depot",
+   "true_lift": 0.374,
+   "true_dip": 0.115
+  },
+  {
+   "event_id": "HD-LAB-2025",
+   "sku_id": "DB-05",
+   "channel": "Home Depot",
+   "true_lift": 0.367,
+   "true_dip": 0.129
+  },
+  {
+   "event_id": "HD-LAB-2025",
+   "sku_id": "PF-01",
+   "channel": "Home Depot",
+   "true_lift": 0.364,
+   "true_dip": 0.1
+  },
+  {
+   "event_id": "HD-LAB-2025",
+   "sku_id": "PF-02",
+   "channel": "Home Depot",
+   "true_lift": 0.353,
+   "true_dip": 0.081
+  },
+  {
+   "event_id": "HD-LAB-2025",
+   "sku_id": "PF-03",
+   "channel": "Home Depot",
+   "true_lift": 0.326,
+   "true_dip": 0.062
+  },
+  {
+   "event_id": "HD-LAB-2025",
+   "sku_id": "PF-04",
+   "channel": "Home Depot",
+   "true_lift": 0.387,
+   "true_dip": 0.056
+  },
+  {
+   "event_id": "HD-LAB-2025",
+   "sku_id": "SB-01",
+   "channel": "Home Depot",
+   "true_lift": 0.761,
+   "true_dip": 0.067
+  },
+  {
+   "event_id": "HD-LAB-2025",
+   "sku_id": "SB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.8,
+   "true_dip": 0.051
+  },
+  {
+   "event_id": "HD-LAB-2025",
+   "sku_id": "SH-02",
+   "channel": "Home Depot",
+   "true_lift": 0.76,
+   "true_dip": 0.113
+  },
+  {
+   "event_id": "HD-LAB-2025",
+   "sku_id": "SH-03",
+   "channel": "Home Depot",
+   "true_lift": 0.8,
+   "true_dip": 0.124
+  },
+  {
+   "event_id": "LOW-LAB-2025",
+   "sku_id": "DB-01",
+   "channel": "Lowe's",
+   "true_lift": 0.495,
+   "true_dip": 0.106
+  },
+  {
+   "event_id": "LOW-LAB-2025",
+   "sku_id": "DB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.473,
+   "true_dip": 0.141
+  },
+  {
+   "event_id": "LOW-LAB-2025",
+   "sku_id": "DB-04",
+   "channel": "Lowe's",
+   "true_lift": 0.475,
+   "true_dip": 0.084
+  },
+  {
+   "event_id": "LOW-LAB-2025",
+   "sku_id": "DB-05",
+   "channel": "Lowe's",
+   "true_lift": 0.426,
+   "true_dip": 0.063
+  },
+  {
+   "event_id": "LOW-LAB-2025",
+   "sku_id": "PF-01",
+   "channel": "Lowe's",
+   "true_lift": 0.731,
+   "true_dip": 0.063
+  },
+  {
+   "event_id": "LOW-LAB-2025",
+   "sku_id": "PF-02",
+   "channel": "Lowe's",
+   "true_lift": 0.762,
+   "true_dip": 0.078
+  },
+  {
+   "event_id": "LOW-LAB-2025",
+   "sku_id": "PF-04",
+   "channel": "Lowe's",
+   "true_lift": 0.786,
+   "true_dip": 0.07
+  },
+  {
+   "event_id": "LOW-LAB-2025",
+   "sku_id": "SB-02",
+   "channel": "Lowe's",
+   "true_lift": 0.687,
+   "true_dip": 0.145
+  },
+  {
+   "event_id": "LOW-LAB-2025",
+   "sku_id": "SB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.575,
+   "true_dip": 0.113
+  },
+  {
+   "event_id": "LOW-LAB-2025",
+   "sku_id": "SH-01",
+   "channel": "Lowe's",
+   "true_lift": 0.456,
+   "true_dip": 0.116
+  },
+  {
+   "event_id": "LOW-LAB-2025",
+   "sku_id": "SH-02",
+   "channel": "Lowe's",
+   "true_lift": 0.473,
+   "true_dip": 0.083
+  },
+  {
+   "event_id": "LOW-LAB-2025",
+   "sku_id": "SH-03",
+   "channel": "Lowe's",
+   "true_lift": 0.5,
+   "true_dip": 0.136
+  },
+  {
+   "event_id": "AMZ-LAB-2025",
+   "sku_id": "DB-01",
+   "channel": "Amazon",
+   "true_lift": 0.362,
+   "true_dip": 0.114
+  },
+  {
+   "event_id": "AMZ-LAB-2025",
+   "sku_id": "DB-02",
+   "channel": "Amazon",
+   "true_lift": 0.351,
+   "true_dip": 0.095
+  },
+  {
+   "event_id": "AMZ-LAB-2025",
+   "sku_id": "DB-03",
+   "channel": "Amazon",
+   "true_lift": 0.397,
+   "true_dip": 0.067
+  },
+  {
+   "event_id": "AMZ-LAB-2025",
+   "sku_id": "DB-04",
+   "channel": "Amazon",
+   "true_lift": 0.327,
+   "true_dip": 0.065
+  },
+  {
+   "event_id": "AMZ-LAB-2025",
+   "sku_id": "PF-02",
+   "channel": "Amazon",
+   "true_lift": 0.607,
+   "true_dip": 0.058
+  },
+  {
+   "event_id": "AMZ-LAB-2025",
+   "sku_id": "PF-03",
+   "channel": "Amazon",
+   "true_lift": 0.593,
+   "true_dip": 0.072
+  },
+  {
+   "event_id": "AMZ-LAB-2025",
+   "sku_id": "SB-01",
+   "channel": "Amazon",
+   "true_lift": 0.25,
+   "true_dip": 0.08
+  },
+  {
+   "event_id": "AMZ-LAB-2025",
+   "sku_id": "SB-02",
+   "channel": "Amazon",
+   "true_lift": 0.255,
+   "true_dip": 0.105
+  },
+  {
+   "event_id": "AMZ-LAB-2025",
+   "sku_id": "SH-01",
+   "channel": "Amazon",
+   "true_lift": 0.722,
+   "true_dip": 0.083
+  },
+  {
+   "event_id": "KTR-LAB-2025",
+   "sku_id": "DB-02",
+   "channel": "keter.com",
+   "true_lift": 0.452,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2025",
+   "sku_id": "DB-03",
+   "channel": "keter.com",
+   "true_lift": 0.418,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2025",
+   "sku_id": "DB-04",
+   "channel": "keter.com",
+   "true_lift": 0.402,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2025",
+   "sku_id": "DB-05",
+   "channel": "keter.com",
+   "true_lift": 0.381,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2025",
+   "sku_id": "PF-01",
+   "channel": "keter.com",
+   "true_lift": 0.289,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2025",
+   "sku_id": "PF-03",
+   "channel": "keter.com",
+   "true_lift": 0.294,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2025",
+   "sku_id": "PF-04",
+   "channel": "keter.com",
+   "true_lift": 0.266,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2025",
+   "sku_id": "SB-03",
+   "channel": "keter.com",
+   "true_lift": 0.249,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2025",
+   "sku_id": "SH-02",
+   "channel": "keter.com",
+   "true_lift": 0.3,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2025",
+   "sku_id": "SH-03",
+   "channel": "keter.com",
+   "true_lift": 0.35,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "HD-SBF-2026",
+   "sku_id": "DB-02",
+   "channel": "Home Depot",
+   "true_lift": 0.268,
+   "true_dip": 0.088
+  },
+  {
+   "event_id": "HD-SBF-2026",
+   "sku_id": "DB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.25,
+   "true_dip": 0.086
+  },
+  {
+   "event_id": "HD-SBF-2026",
+   "sku_id": "DB-04",
+   "channel": "Home Depot",
+   "true_lift": 0.25,
+   "true_dip": 0.146
+  },
+  {
+   "event_id": "HD-SBF-2026",
+   "sku_id": "DB-05",
+   "channel": "Home Depot",
+   "true_lift": 0.266,
+   "true_dip": 0.077
+  },
+  {
+   "event_id": "HD-SBF-2026",
+   "sku_id": "PF-01",
+   "channel": "Home Depot",
+   "true_lift": 0.511,
+   "true_dip": 0.07
+  },
+  {
+   "event_id": "HD-SBF-2026",
+   "sku_id": "PF-02",
+   "channel": "Home Depot",
+   "true_lift": 0.542,
+   "true_dip": 0.068
+  },
+  {
+   "event_id": "HD-SBF-2026",
+   "sku_id": "PF-03",
+   "channel": "Home Depot",
+   "true_lift": 0.467,
+   "true_dip": 0.122
+  },
+  {
+   "event_id": "HD-SBF-2026",
+   "sku_id": "PF-04",
+   "channel": "Home Depot",
+   "true_lift": 0.534,
+   "true_dip": 0.108
+  },
+  {
+   "event_id": "HD-SBF-2026",
+   "sku_id": "SB-01",
+   "channel": "Home Depot",
+   "true_lift": 0.763,
+   "true_dip": 0.092
+  },
+  {
+   "event_id": "HD-SBF-2026",
+   "sku_id": "SB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.781,
+   "true_dip": 0.083
+  },
+  {
+   "event_id": "HD-SBF-2026",
+   "sku_id": "SH-02",
+   "channel": "Home Depot",
+   "true_lift": 0.797,
+   "true_dip": 0.122
+  },
+  {
+   "event_id": "HD-SBF-2026",
+   "sku_id": "SH-03",
+   "channel": "Home Depot",
+   "true_lift": 0.708,
+   "true_dip": 0.06
+  },
+  {
+   "event_id": "WMT-SBF-2026",
+   "sku_id": "DB-01",
+   "channel": "Walmart",
+   "true_lift": 0.456,
+   "true_dip": 0.149
+  },
+  {
+   "event_id": "WMT-SBF-2026",
+   "sku_id": "DB-02",
+   "channel": "Walmart",
+   "true_lift": 0.426,
+   "true_dip": 0.095
+  },
+  {
+   "event_id": "WMT-SBF-2026",
+   "sku_id": "DB-03",
+   "channel": "Walmart",
+   "true_lift": 0.419,
+   "true_dip": 0.148
+  },
+  {
+   "event_id": "WMT-SBF-2026",
+   "sku_id": "DB-04",
+   "channel": "Walmart",
+   "true_lift": 0.317,
+   "true_dip": 0.072
+  },
+  {
+   "event_id": "WMT-SBF-2026",
+   "sku_id": "PF-01",
+   "channel": "Walmart",
+   "true_lift": 0.405,
+   "true_dip": 0.055
+  },
+  {
+   "event_id": "WMT-SBF-2026",
+   "sku_id": "PF-02",
+   "channel": "Walmart",
+   "true_lift": 0.287,
+   "true_dip": 0.076
+  },
+  {
+   "event_id": "WMT-SBF-2026",
+   "sku_id": "PF-03",
+   "channel": "Walmart",
+   "true_lift": 0.293,
+   "true_dip": 0.133
+  },
+  {
+   "event_id": "WMT-SBF-2026",
+   "sku_id": "SB-01",
+   "channel": "Walmart",
+   "true_lift": 0.302,
+   "true_dip": 0.077
+  },
+  {
+   "event_id": "WMT-SBF-2026",
+   "sku_id": "SB-02",
+   "channel": "Walmart",
+   "true_lift": 0.349,
+   "true_dip": 0.106
+  },
+  {
+   "event_id": "WMT-SBF-2026",
+   "sku_id": "SB-03",
+   "channel": "Walmart",
+   "true_lift": 0.3,
+   "true_dip": 0.05
+  },
+  {
+   "event_id": "WMT-SBF-2026",
+   "sku_id": "SH-01",
+   "channel": "Walmart",
+   "true_lift": 0.428,
+   "true_dip": 0.123
+  },
+  {
+   "event_id": "WMT-SBF-2026",
+   "sku_id": "SH-02",
+   "channel": "Walmart",
+   "true_lift": 0.403,
+   "true_dip": 0.133
+  },
+  {
+   "event_id": "LOW-SBF-2026",
+   "sku_id": "DB-01",
+   "channel": "Lowe's",
+   "true_lift": 0.575,
+   "true_dip": 0.13
+  },
+  {
+   "event_id": "LOW-SBF-2026",
+   "sku_id": "DB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.617,
+   "true_dip": 0.112
+  },
+  {
+   "event_id": "LOW-SBF-2026",
+   "sku_id": "DB-04",
+   "channel": "Lowe's",
+   "true_lift": 0.59,
+   "true_dip": 0.101
+  },
+  {
+   "event_id": "LOW-SBF-2026",
+   "sku_id": "DB-05",
+   "channel": "Lowe's",
+   "true_lift": 0.583,
+   "true_dip": 0.09
+  },
+  {
+   "event_id": "LOW-SBF-2026",
+   "sku_id": "PF-01",
+   "channel": "Lowe's",
+   "true_lift": 0.624,
+   "true_dip": 0.069
+  },
+  {
+   "event_id": "LOW-SBF-2026",
+   "sku_id": "PF-02",
+   "channel": "Lowe's",
+   "true_lift": 0.658,
+   "true_dip": 0.122
+  },
+  {
+   "event_id": "LOW-SBF-2026",
+   "sku_id": "PF-04",
+   "channel": "Lowe's",
+   "true_lift": 0.663,
+   "true_dip": 0.08
+  },
+  {
+   "event_id": "LOW-SBF-2026",
+   "sku_id": "SB-02",
+   "channel": "Lowe's",
+   "true_lift": 0.594,
+   "true_dip": 0.107
+  },
+  {
+   "event_id": "LOW-SBF-2026",
+   "sku_id": "SB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.538,
+   "true_dip": 0.142
+  },
+  {
+   "event_id": "LOW-SBF-2026",
+   "sku_id": "SH-01",
+   "channel": "Lowe's",
+   "true_lift": 0.674,
+   "true_dip": 0.074
+  },
+  {
+   "event_id": "LOW-SBF-2026",
+   "sku_id": "SH-02",
+   "channel": "Lowe's",
+   "true_lift": 0.593,
+   "true_dip": 0.135
+  },
+  {
+   "event_id": "LOW-SBF-2026",
+   "sku_id": "SH-03",
+   "channel": "Lowe's",
+   "true_lift": 0.674,
+   "true_dip": 0.09
+  },
+  {
+   "event_id": "KTR-SPR-2026",
+   "sku_id": "DB-02",
+   "channel": "keter.com",
+   "true_lift": 0.2,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2026",
+   "sku_id": "DB-03",
+   "channel": "keter.com",
+   "true_lift": 0.255,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2026",
+   "sku_id": "DB-04",
+   "channel": "keter.com",
+   "true_lift": 0.235,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2026",
+   "sku_id": "DB-05",
+   "channel": "keter.com",
+   "true_lift": 0.229,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2026",
+   "sku_id": "PF-01",
+   "channel": "keter.com",
+   "true_lift": 0.389,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2026",
+   "sku_id": "PF-03",
+   "channel": "keter.com",
+   "true_lift": 0.449,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2026",
+   "sku_id": "PF-04",
+   "channel": "keter.com",
+   "true_lift": 0.481,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2026",
+   "sku_id": "SB-03",
+   "channel": "keter.com",
+   "true_lift": 0.346,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2026",
+   "sku_id": "SH-02",
+   "channel": "keter.com",
+   "true_lift": 0.261,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2026",
+   "sku_id": "SH-03",
+   "channel": "keter.com",
+   "true_lift": 0.317,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "LOW-MEM-2026",
+   "sku_id": "DB-01",
+   "channel": "Lowe's",
+   "true_lift": 0.75,
+   "true_dip": 0.121
+  },
+  {
+   "event_id": "LOW-MEM-2026",
+   "sku_id": "DB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.8,
+   "true_dip": 0.139
+  },
+  {
+   "event_id": "LOW-MEM-2026",
+   "sku_id": "DB-04",
+   "channel": "Lowe's",
+   "true_lift": 0.8,
+   "true_dip": 0.064
+  },
+  {
+   "event_id": "LOW-MEM-2026",
+   "sku_id": "DB-05",
+   "channel": "Lowe's",
+   "true_lift": 0.729,
+   "true_dip": 0.101
+  },
+  {
+   "event_id": "LOW-MEM-2026",
+   "sku_id": "PF-01",
+   "channel": "Lowe's",
+   "true_lift": 0.399,
+   "true_dip": 0.055
+  },
+  {
+   "event_id": "LOW-MEM-2026",
+   "sku_id": "PF-02",
+   "channel": "Lowe's",
+   "true_lift": 0.392,
+   "true_dip": 0.116
+  },
+  {
+   "event_id": "LOW-MEM-2026",
+   "sku_id": "PF-04",
+   "channel": "Lowe's",
+   "true_lift": 0.371,
+   "true_dip": 0.11
+  },
+  {
+   "event_id": "LOW-MEM-2026",
+   "sku_id": "SB-02",
+   "channel": "Lowe's",
+   "true_lift": 0.512,
+   "true_dip": 0.075
+  },
+  {
+   "event_id": "LOW-MEM-2026",
+   "sku_id": "SB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.436,
+   "true_dip": 0.09
+  },
+  {
+   "event_id": "LOW-MEM-2026",
+   "sku_id": "SH-01",
+   "channel": "Lowe's",
+   "true_lift": 0.61,
+   "true_dip": 0.052
+  },
+  {
+   "event_id": "LOW-MEM-2026",
+   "sku_id": "SH-02",
+   "channel": "Lowe's",
+   "true_lift": 0.734,
+   "true_dip": 0.063
+  },
+  {
+   "event_id": "LOW-MEM-2026",
+   "sku_id": "SH-03",
+   "channel": "Lowe's",
+   "true_lift": 0.672,
+   "true_dip": 0.104
+  },
+  {
+   "event_id": "WMT-MEM-2026",
+   "sku_id": "DB-01",
+   "channel": "Walmart",
+   "true_lift": 0.377,
+   "true_dip": 0.111
+  },
+  {
+   "event_id": "WMT-MEM-2026",
+   "sku_id": "DB-02",
+   "channel": "Walmart",
+   "true_lift": 0.437,
+   "true_dip": 0.092
+  },
+  {
+   "event_id": "WMT-MEM-2026",
+   "sku_id": "DB-03",
+   "channel": "Walmart",
+   "true_lift": 0.34,
+   "true_dip": 0.134
+  },
+  {
+   "event_id": "WMT-MEM-2026",
+   "sku_id": "DB-04",
+   "channel": "Walmart",
+   "true_lift": 0.404,
+   "true_dip": 0.137
+  },
+  {
+   "event_id": "WMT-MEM-2026",
+   "sku_id": "PF-01",
+   "channel": "Walmart",
+   "true_lift": 0.717,
+   "true_dip": 0.054
+  },
+  {
+   "event_id": "WMT-MEM-2026",
+   "sku_id": "PF-02",
+   "channel": "Walmart",
+   "true_lift": 0.756,
+   "true_dip": 0.071
+  },
+  {
+   "event_id": "WMT-MEM-2026",
+   "sku_id": "PF-03",
+   "channel": "Walmart",
+   "true_lift": 0.713,
+   "true_dip": 0.084
+  },
+  {
+   "event_id": "WMT-MEM-2026",
+   "sku_id": "SB-01",
+   "channel": "Walmart",
+   "true_lift": 0.482,
+   "true_dip": 0.09
+  },
+  {
+   "event_id": "WMT-MEM-2026",
+   "sku_id": "SB-02",
+   "channel": "Walmart",
+   "true_lift": 0.541,
+   "true_dip": 0.058
+  },
+  {
+   "event_id": "WMT-MEM-2026",
+   "sku_id": "SB-03",
+   "channel": "Walmart",
+   "true_lift": 0.551,
+   "true_dip": 0.113
+  },
+  {
+   "event_id": "WMT-MEM-2026",
+   "sku_id": "SH-01",
+   "channel": "Walmart",
+   "true_lift": 0.462,
+   "true_dip": 0.096
+  },
+  {
+   "event_id": "WMT-MEM-2026",
+   "sku_id": "SH-02",
+   "channel": "Walmart",
+   "true_lift": 0.518,
+   "true_dip": 0.117
+  },
+  {
+   "event_id": "AMZ-MEM-2026",
+   "sku_id": "DB-01",
+   "channel": "Amazon",
+   "true_lift": 0.665,
+   "true_dip": 0.068
+  },
+  {
+   "event_id": "AMZ-MEM-2026",
+   "sku_id": "DB-02",
+   "channel": "Amazon",
+   "true_lift": 0.722,
+   "true_dip": 0.141
+  },
+  {
+   "event_id": "AMZ-MEM-2026",
+   "sku_id": "DB-03",
+   "channel": "Amazon",
+   "true_lift": 0.696,
+   "true_dip": 0.131
+  },
+  {
+   "event_id": "AMZ-MEM-2026",
+   "sku_id": "DB-04",
+   "channel": "Amazon",
+   "true_lift": 0.652,
+   "true_dip": 0.146
+  },
+  {
+   "event_id": "AMZ-MEM-2026",
+   "sku_id": "PF-02",
+   "channel": "Amazon",
+   "true_lift": 0.471,
+   "true_dip": 0.127
+  },
+  {
+   "event_id": "AMZ-MEM-2026",
+   "sku_id": "PF-03",
+   "channel": "Amazon",
+   "true_lift": 0.469,
+   "true_dip": 0.071
+  },
+  {
+   "event_id": "AMZ-MEM-2026",
+   "sku_id": "SB-01",
+   "channel": "Amazon",
+   "true_lift": 0.279,
+   "true_dip": 0.149
+  },
+  {
+   "event_id": "AMZ-MEM-2026",
+   "sku_id": "SB-02",
+   "channel": "Amazon",
+   "true_lift": 0.291,
+   "true_dip": 0.102
+  },
+  {
+   "event_id": "AMZ-MEM-2026",
+   "sku_id": "SH-01",
+   "channel": "Amazon",
+   "true_lift": 0.696,
+   "true_dip": 0.093
+  },
+  {
+   "event_id": "HD-MEM-2026",
+   "sku_id": "DB-02",
+   "channel": "Home Depot",
+   "true_lift": 0.68,
+   "true_dip": 0.137
+  },
+  {
+   "event_id": "HD-MEM-2026",
+   "sku_id": "DB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.576,
+   "true_dip": 0.074
+  },
+  {
+   "event_id": "HD-MEM-2026",
+   "sku_id": "DB-04",
+   "channel": "Home Depot",
+   "true_lift": 0.591,
+   "true_dip": 0.061
+  },
+  {
+   "event_id": "HD-MEM-2026",
+   "sku_id": "DB-05",
+   "channel": "Home Depot",
+   "true_lift": 0.588,
+   "true_dip": 0.065
+  },
+  {
+   "event_id": "HD-MEM-2026",
+   "sku_id": "PF-01",
+   "channel": "Home Depot",
+   "true_lift": 0.465,
+   "true_dip": 0.052
+  },
+  {
+   "event_id": "HD-MEM-2026",
+   "sku_id": "PF-02",
+   "channel": "Home Depot",
+   "true_lift": 0.459,
+   "true_dip": 0.055
+  },
+  {
+   "event_id": "HD-MEM-2026",
+   "sku_id": "PF-03",
+   "channel": "Home Depot",
+   "true_lift": 0.489,
+   "true_dip": 0.089
+  },
+  {
+   "event_id": "HD-MEM-2026",
+   "sku_id": "PF-04",
+   "channel": "Home Depot",
+   "true_lift": 0.484,
+   "true_dip": 0.138
+  },
+  {
+   "event_id": "HD-MEM-2026",
+   "sku_id": "SB-01",
+   "channel": "Home Depot",
+   "true_lift": 0.276,
+   "true_dip": 0.068
+  },
+  {
+   "event_id": "HD-MEM-2026",
+   "sku_id": "SB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.418,
+   "true_dip": 0.107
+  },
+  {
+   "event_id": "HD-MEM-2026",
+   "sku_id": "SH-02",
+   "channel": "Home Depot",
+   "true_lift": 0.484,
+   "true_dip": 0.064
+  },
+  {
+   "event_id": "HD-MEM-2026",
+   "sku_id": "SH-03",
+   "channel": "Home Depot",
+   "true_lift": 0.446,
+   "true_dip": 0.078
+  },
+  {
+   "event_id": "KTR-MEM-2026",
+   "sku_id": "DB-02",
+   "channel": "keter.com",
+   "true_lift": 0.259,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2026",
+   "sku_id": "DB-03",
+   "channel": "keter.com",
+   "true_lift": 0.279,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2026",
+   "sku_id": "DB-04",
+   "channel": "keter.com",
+   "true_lift": 0.224,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2026",
+   "sku_id": "DB-05",
+   "channel": "keter.com",
+   "true_lift": 0.258,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2026",
+   "sku_id": "PF-01",
+   "channel": "keter.com",
+   "true_lift": 0.235,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2026",
+   "sku_id": "PF-03",
+   "channel": "keter.com",
+   "true_lift": 0.305,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2026",
+   "sku_id": "PF-04",
+   "channel": "keter.com",
+   "true_lift": 0.242,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2026",
+   "sku_id": "SB-03",
+   "channel": "keter.com",
+   "true_lift": 0.296,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2026",
+   "sku_id": "SH-02",
+   "channel": "keter.com",
+   "true_lift": 0.2,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2026",
+   "sku_id": "SH-03",
+   "channel": "keter.com",
+   "true_lift": 0.2,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "AMZ-JUL-2026",
+   "sku_id": "DB-01",
+   "channel": "Amazon",
+   "true_lift": 0.599,
+   "true_dip": 0.08
+  },
+  {
+   "event_id": "AMZ-JUL-2026",
+   "sku_id": "DB-02",
+   "channel": "Amazon",
+   "true_lift": 0.653,
+   "true_dip": 0.111
+  },
+  {
+   "event_id": "AMZ-JUL-2026",
+   "sku_id": "DB-03",
+   "channel": "Amazon",
+   "true_lift": 0.677,
+   "true_dip": 0.052
+  },
+  {
+   "event_id": "AMZ-JUL-2026",
+   "sku_id": "DB-04",
+   "channel": "Amazon",
+   "true_lift": 0.602,
+   "true_dip": 0.106
+  },
+  {
+   "event_id": "AMZ-JUL-2026",
+   "sku_id": "PF-02",
+   "channel": "Amazon",
+   "true_lift": 0.668,
+   "true_dip": 0.09
+  },
+  {
+   "event_id": "AMZ-JUL-2026",
+   "sku_id": "PF-03",
+   "channel": "Amazon",
+   "true_lift": 0.725,
+   "true_dip": 0.125
+  },
+  {
+   "event_id": "AMZ-JUL-2026",
+   "sku_id": "SB-01",
+   "channel": "Amazon",
+   "true_lift": 0.574,
+   "true_dip": 0.125
+  },
+  {
+   "event_id": "AMZ-JUL-2026",
+   "sku_id": "SB-02",
+   "channel": "Amazon",
+   "true_lift": 0.587,
+   "true_dip": 0.103
+  },
+  {
+   "event_id": "AMZ-JUL-2026",
+   "sku_id": "SH-01",
+   "channel": "Amazon",
+   "true_lift": 0.574,
+   "true_dip": 0.085
+  },
+  {
+   "event_id": "HD-JUL-2026",
+   "sku_id": "DB-02",
+   "channel": "Home Depot",
+   "true_lift": 0.551,
+   "true_dip": 0.138
+  },
+  {
+   "event_id": "HD-JUL-2026",
+   "sku_id": "DB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.589,
+   "true_dip": 0.061
+  },
+  {
+   "event_id": "HD-JUL-2026",
+   "sku_id": "DB-04",
+   "channel": "Home Depot",
+   "true_lift": 0.613,
+   "true_dip": 0.14
+  },
+  {
+   "event_id": "HD-JUL-2026",
+   "sku_id": "DB-05",
+   "channel": "Home Depot",
+   "true_lift": 0.629,
+   "true_dip": 0.064
+  },
+  {
+   "event_id": "HD-JUL-2026",
+   "sku_id": "PF-01",
+   "channel": "Home Depot",
+   "true_lift": 0.8,
+   "true_dip": 0.13
+  },
+  {
+   "event_id": "HD-JUL-2026",
+   "sku_id": "PF-02",
+   "channel": "Home Depot",
+   "true_lift": 0.713,
+   "true_dip": 0.056
+  },
+  {
+   "event_id": "HD-JUL-2026",
+   "sku_id": "PF-03",
+   "channel": "Home Depot",
+   "true_lift": 0.8,
+   "true_dip": 0.127
+  },
+  {
+   "event_id": "HD-JUL-2026",
+   "sku_id": "PF-04",
+   "channel": "Home Depot",
+   "true_lift": 0.8,
+   "true_dip": 0.054
+  },
+  {
+   "event_id": "HD-JUL-2026",
+   "sku_id": "SB-01",
+   "channel": "Home Depot",
+   "true_lift": 0.632,
+   "true_dip": 0.1
+  },
+  {
+   "event_id": "HD-JUL-2026",
+   "sku_id": "SB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.717,
+   "true_dip": 0.135
+  },
+  {
+   "event_id": "HD-JUL-2026",
+   "sku_id": "SH-02",
+   "channel": "Home Depot",
+   "true_lift": 0.533,
+   "true_dip": 0.141
+  },
+  {
+   "event_id": "HD-JUL-2026",
+   "sku_id": "SH-03",
+   "channel": "Home Depot",
+   "true_lift": 0.546,
+   "true_dip": 0.051
+  },
+  {
+   "event_id": "LOW-JUL-2026",
+   "sku_id": "DB-01",
+   "channel": "Lowe's",
+   "true_lift": 0.766,
+   "true_dip": 0.074
+  },
+  {
+   "event_id": "LOW-JUL-2026",
+   "sku_id": "DB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.732,
+   "true_dip": 0.139
+  },
+  {
+   "event_id": "LOW-JUL-2026",
+   "sku_id": "DB-04",
+   "channel": "Lowe's",
+   "true_lift": 0.722,
+   "true_dip": 0.099
+  },
+  {
+   "event_id": "LOW-JUL-2026",
+   "sku_id": "DB-05",
+   "channel": "Lowe's",
+   "true_lift": 0.738,
+   "true_dip": 0.093
+  },
+  {
+   "event_id": "LOW-JUL-2026",
+   "sku_id": "PF-01",
+   "channel": "Lowe's",
+   "true_lift": 0.783,
+   "true_dip": 0.142
+  },
+  {
+   "event_id": "LOW-JUL-2026",
+   "sku_id": "PF-02",
+   "channel": "Lowe's",
+   "true_lift": 0.78,
+   "true_dip": 0.097
+  },
+  {
+   "event_id": "LOW-JUL-2026",
+   "sku_id": "PF-04",
+   "channel": "Lowe's",
+   "true_lift": 0.757,
+   "true_dip": 0.069
+  },
+  {
+   "event_id": "LOW-JUL-2026",
+   "sku_id": "SB-02",
+   "channel": "Lowe's",
+   "true_lift": 0.545,
+   "true_dip": 0.124
+  },
+  {
+   "event_id": "LOW-JUL-2026",
+   "sku_id": "SB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.594,
+   "true_dip": 0.142
+  },
+  {
+   "event_id": "LOW-JUL-2026",
+   "sku_id": "SH-01",
+   "channel": "Lowe's",
+   "true_lift": 0.583,
+   "true_dip": 0.145
+  },
+  {
+   "event_id": "LOW-JUL-2026",
+   "sku_id": "SH-02",
+   "channel": "Lowe's",
+   "true_lift": 0.627,
+   "true_dip": 0.066
+  },
+  {
+   "event_id": "LOW-JUL-2026",
+   "sku_id": "SH-03",
+   "channel": "Lowe's",
+   "true_lift": 0.604,
+   "true_dip": 0.075
+  },
+  {
+   "event_id": "WMT-JUL-2026",
+   "sku_id": "DB-01",
+   "channel": "Walmart",
+   "true_lift": 0.589,
+   "true_dip": 0.085
+  },
+  {
+   "event_id": "WMT-JUL-2026",
+   "sku_id": "DB-02",
+   "channel": "Walmart",
+   "true_lift": 0.512,
+   "true_dip": 0.146
+  },
+  {
+   "event_id": "WMT-JUL-2026",
+   "sku_id": "DB-03",
+   "channel": "Walmart",
+   "true_lift": 0.463,
+   "true_dip": 0.131
+  },
+  {
+   "event_id": "WMT-JUL-2026",
+   "sku_id": "DB-04",
+   "channel": "Walmart",
+   "true_lift": 0.499,
+   "true_dip": 0.096
+  },
+  {
+   "event_id": "WMT-JUL-2026",
+   "sku_id": "PF-01",
+   "channel": "Walmart",
+   "true_lift": 0.462,
+   "true_dip": 0.061
+  },
+  {
+   "event_id": "WMT-JUL-2026",
+   "sku_id": "PF-02",
+   "channel": "Walmart",
+   "true_lift": 0.412,
+   "true_dip": 0.07
+  },
+  {
+   "event_id": "WMT-JUL-2026",
+   "sku_id": "PF-03",
+   "channel": "Walmart",
+   "true_lift": 0.488,
+   "true_dip": 0.138
+  },
+  {
+   "event_id": "WMT-JUL-2026",
+   "sku_id": "SB-01",
+   "channel": "Walmart",
+   "true_lift": 0.511,
+   "true_dip": 0.068
+  },
+  {
+   "event_id": "WMT-JUL-2026",
+   "sku_id": "SB-02",
+   "channel": "Walmart",
+   "true_lift": 0.533,
+   "true_dip": 0.065
+  },
+  {
+   "event_id": "WMT-JUL-2026",
+   "sku_id": "SB-03",
+   "channel": "Walmart",
+   "true_lift": 0.505,
+   "true_dip": 0.063
+  },
+  {
+   "event_id": "WMT-JUL-2026",
+   "sku_id": "SH-01",
+   "channel": "Walmart",
+   "true_lift": 0.688,
+   "true_dip": 0.063
+  },
+  {
+   "event_id": "WMT-JUL-2026",
+   "sku_id": "SH-02",
+   "channel": "Walmart",
+   "true_lift": 0.79,
+   "true_dip": 0.125
+  },
+  {
+   "event_id": "LOW-LAB-2026",
+   "sku_id": "DB-01",
+   "channel": "Lowe's",
+   "true_lift": 0.422,
+   "true_dip": 0.09
+  },
+  {
+   "event_id": "LOW-LAB-2026",
+   "sku_id": "DB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.442,
+   "true_dip": 0.094
+  },
+  {
+   "event_id": "LOW-LAB-2026",
+   "sku_id": "DB-04",
+   "channel": "Lowe's",
+   "true_lift": 0.475,
+   "true_dip": 0.082
+  },
+  {
+   "event_id": "LOW-LAB-2026",
+   "sku_id": "DB-05",
+   "channel": "Lowe's",
+   "true_lift": 0.481,
+   "true_dip": 0.113
+  },
+  {
+   "event_id": "LOW-LAB-2026",
+   "sku_id": "PF-01",
+   "channel": "Lowe's",
+   "true_lift": 0.8,
+   "true_dip": 0.074
+  },
+  {
+   "event_id": "LOW-LAB-2026",
+   "sku_id": "PF-02",
+   "channel": "Lowe's",
+   "true_lift": 0.8,
+   "true_dip": 0.076
+  },
+  {
+   "event_id": "LOW-LAB-2026",
+   "sku_id": "PF-04",
+   "channel": "Lowe's",
+   "true_lift": 0.8,
+   "true_dip": 0.072
+  },
+  {
+   "event_id": "LOW-LAB-2026",
+   "sku_id": "SB-02",
+   "channel": "Lowe's",
+   "true_lift": 0.507,
+   "true_dip": 0.067
+  },
+  {
+   "event_id": "LOW-LAB-2026",
+   "sku_id": "SB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.523,
+   "true_dip": 0.13
+  },
+  {
+   "event_id": "LOW-LAB-2026",
+   "sku_id": "SH-01",
+   "channel": "Lowe's",
+   "true_lift": 0.632,
+   "true_dip": 0.141
+  },
+  {
+   "event_id": "LOW-LAB-2026",
+   "sku_id": "SH-02",
+   "channel": "Lowe's",
+   "true_lift": 0.684,
+   "true_dip": 0.148
+  },
+  {
+   "event_id": "LOW-LAB-2026",
+   "sku_id": "SH-03",
+   "channel": "Lowe's",
+   "true_lift": 0.613,
+   "true_dip": 0.126
+  },
+  {
+   "event_id": "KTR-LAB-2026",
+   "sku_id": "DB-02",
+   "channel": "keter.com",
+   "true_lift": 0.352,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2026",
+   "sku_id": "DB-03",
+   "channel": "keter.com",
+   "true_lift": 0.302,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2026",
+   "sku_id": "DB-04",
+   "channel": "keter.com",
+   "true_lift": 0.33,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2026",
+   "sku_id": "DB-05",
+   "channel": "keter.com",
+   "true_lift": 0.369,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2026",
+   "sku_id": "PF-01",
+   "channel": "keter.com",
+   "true_lift": 0.321,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2026",
+   "sku_id": "PF-03",
+   "channel": "keter.com",
+   "true_lift": 0.305,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2026",
+   "sku_id": "PF-04",
+   "channel": "keter.com",
+   "true_lift": 0.299,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2026",
+   "sku_id": "SB-03",
+   "channel": "keter.com",
+   "true_lift": 0.345,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2026",
+   "sku_id": "SH-02",
+   "channel": "keter.com",
+   "true_lift": 0.314,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-LAB-2026",
+   "sku_id": "SH-03",
+   "channel": "keter.com",
+   "true_lift": 0.315,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "AMZ-LAB-2026",
+   "sku_id": "DB-01",
+   "channel": "Amazon",
+   "true_lift": 0.693,
+   "true_dip": 0.117
+  },
+  {
+   "event_id": "AMZ-LAB-2026",
+   "sku_id": "DB-02",
+   "channel": "Amazon",
+   "true_lift": 0.665,
+   "true_dip": 0.095
+  },
+  {
+   "event_id": "AMZ-LAB-2026",
+   "sku_id": "DB-03",
+   "channel": "Amazon",
+   "true_lift": 0.684,
+   "true_dip": 0.072
+  },
+  {
+   "event_id": "AMZ-LAB-2026",
+   "sku_id": "DB-04",
+   "channel": "Amazon",
+   "true_lift": 0.653,
+   "true_dip": 0.074
+  },
+  {
+   "event_id": "AMZ-LAB-2026",
+   "sku_id": "PF-02",
+   "channel": "Amazon",
+   "true_lift": 0.528,
+   "true_dip": 0.112
+  },
+  {
+   "event_id": "AMZ-LAB-2026",
+   "sku_id": "PF-03",
+   "channel": "Amazon",
+   "true_lift": 0.592,
+   "true_dip": 0.103
+  },
+  {
+   "event_id": "AMZ-LAB-2026",
+   "sku_id": "SB-01",
+   "channel": "Amazon",
+   "true_lift": 0.288,
+   "true_dip": 0.057
+  },
+  {
+   "event_id": "AMZ-LAB-2026",
+   "sku_id": "SB-02",
+   "channel": "Amazon",
+   "true_lift": 0.336,
+   "true_dip": 0.142
+  },
+  {
+   "event_id": "AMZ-LAB-2026",
+   "sku_id": "SH-01",
+   "channel": "Amazon",
+   "true_lift": 0.485,
+   "true_dip": 0.126
+  },
+  {
+   "event_id": "HD-LAB-2026",
+   "sku_id": "DB-02",
+   "channel": "Home Depot",
+   "true_lift": 0.616,
+   "true_dip": 0.062
+  },
+  {
+   "event_id": "HD-LAB-2026",
+   "sku_id": "DB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.461,
+   "true_dip": 0.15
+  },
+  {
+   "event_id": "HD-LAB-2026",
+   "sku_id": "DB-04",
+   "channel": "Home Depot",
+   "true_lift": 0.597,
+   "true_dip": 0.119
+  },
+  {
+   "event_id": "HD-LAB-2026",
+   "sku_id": "DB-05",
+   "channel": "Home Depot",
+   "true_lift": 0.518,
+   "true_dip": 0.114
+  },
+  {
+   "event_id": "HD-LAB-2026",
+   "sku_id": "PF-01",
+   "channel": "Home Depot",
+   "true_lift": 0.783,
+   "true_dip": 0.134
+  },
+  {
+   "event_id": "HD-LAB-2026",
+   "sku_id": "PF-02",
+   "channel": "Home Depot",
+   "true_lift": 0.771,
+   "true_dip": 0.095
+  },
+  {
+   "event_id": "HD-LAB-2026",
+   "sku_id": "PF-03",
+   "channel": "Home Depot",
+   "true_lift": 0.7,
+   "true_dip": 0.126
+  },
+  {
+   "event_id": "HD-LAB-2026",
+   "sku_id": "PF-04",
+   "channel": "Home Depot",
+   "true_lift": 0.728,
+   "true_dip": 0.065
+  },
+  {
+   "event_id": "HD-LAB-2026",
+   "sku_id": "SB-01",
+   "channel": "Home Depot",
+   "true_lift": 0.432,
+   "true_dip": 0.054
+  },
+  {
+   "event_id": "HD-LAB-2026",
+   "sku_id": "SB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.407,
+   "true_dip": 0.099
+  },
+  {
+   "event_id": "HD-LAB-2026",
+   "sku_id": "SH-02",
+   "channel": "Home Depot",
+   "true_lift": 0.632,
+   "true_dip": 0.103
+  },
+  {
+   "event_id": "HD-LAB-2026",
+   "sku_id": "SH-03",
+   "channel": "Home Depot",
+   "true_lift": 0.662,
+   "true_dip": 0.134
+  },
+  {
+   "event_id": "HD-SBF-2027",
+   "sku_id": "DB-02",
+   "channel": "Home Depot",
+   "true_lift": 0.307,
+   "true_dip": 0.108
+  },
+  {
+   "event_id": "HD-SBF-2027",
+   "sku_id": "DB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.277,
+   "true_dip": 0.052
+  },
+  {
+   "event_id": "HD-SBF-2027",
+   "sku_id": "DB-04",
+   "channel": "Home Depot",
+   "true_lift": 0.274,
+   "true_dip": 0.128
+  },
+  {
+   "event_id": "HD-SBF-2027",
+   "sku_id": "DB-05",
+   "channel": "Home Depot",
+   "true_lift": 0.366,
+   "true_dip": 0.099
+  },
+  {
+   "event_id": "HD-SBF-2027",
+   "sku_id": "PF-01",
+   "channel": "Home Depot",
+   "true_lift": 0.281,
+   "true_dip": 0.133
+  },
+  {
+   "event_id": "HD-SBF-2027",
+   "sku_id": "PF-02",
+   "channel": "Home Depot",
+   "true_lift": 0.311,
+   "true_dip": 0.105
+  },
+  {
+   "event_id": "HD-SBF-2027",
+   "sku_id": "PF-03",
+   "channel": "Home Depot",
+   "true_lift": 0.25,
+   "true_dip": 0.078
+  },
+  {
+   "event_id": "HD-SBF-2027",
+   "sku_id": "PF-04",
+   "channel": "Home Depot",
+   "true_lift": 0.316,
+   "true_dip": 0.127
+  },
+  {
+   "event_id": "HD-SBF-2027",
+   "sku_id": "SB-01",
+   "channel": "Home Depot",
+   "true_lift": 0.372,
+   "true_dip": 0.073
+  },
+  {
+   "event_id": "HD-SBF-2027",
+   "sku_id": "SB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.294,
+   "true_dip": 0.087
+  },
+  {
+   "event_id": "HD-SBF-2027",
+   "sku_id": "SH-02",
+   "channel": "Home Depot",
+   "true_lift": 0.652,
+   "true_dip": 0.097
+  },
+  {
+   "event_id": "HD-SBF-2027",
+   "sku_id": "SH-03",
+   "channel": "Home Depot",
+   "true_lift": 0.646,
+   "true_dip": 0.102
+  },
+  {
+   "event_id": "LOW-SBF-2027",
+   "sku_id": "DB-01",
+   "channel": "Lowe's",
+   "true_lift": 0.646,
+   "true_dip": 0.052
+  },
+  {
+   "event_id": "LOW-SBF-2027",
+   "sku_id": "DB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.655,
+   "true_dip": 0.084
+  },
+  {
+   "event_id": "LOW-SBF-2027",
+   "sku_id": "DB-04",
+   "channel": "Lowe's",
+   "true_lift": 0.677,
+   "true_dip": 0.125
+  },
+  {
+   "event_id": "LOW-SBF-2027",
+   "sku_id": "DB-05",
+   "channel": "Lowe's",
+   "true_lift": 0.654,
+   "true_dip": 0.14
+  },
+  {
+   "event_id": "LOW-SBF-2027",
+   "sku_id": "PF-01",
+   "channel": "Lowe's",
+   "true_lift": 0.338,
+   "true_dip": 0.137
+  },
+  {
+   "event_id": "LOW-SBF-2027",
+   "sku_id": "PF-02",
+   "channel": "Lowe's",
+   "true_lift": 0.32,
+   "true_dip": 0.129
+  },
+  {
+   "event_id": "LOW-SBF-2027",
+   "sku_id": "PF-04",
+   "channel": "Lowe's",
+   "true_lift": 0.298,
+   "true_dip": 0.098
+  },
+  {
+   "event_id": "LOW-SBF-2027",
+   "sku_id": "SB-02",
+   "channel": "Lowe's",
+   "true_lift": 0.355,
+   "true_dip": 0.131
+  },
+  {
+   "event_id": "LOW-SBF-2027",
+   "sku_id": "SB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.285,
+   "true_dip": 0.069
+  },
+  {
+   "event_id": "LOW-SBF-2027",
+   "sku_id": "SH-01",
+   "channel": "Lowe's",
+   "true_lift": 0.374,
+   "true_dip": 0.141
+  },
+  {
+   "event_id": "LOW-SBF-2027",
+   "sku_id": "SH-02",
+   "channel": "Lowe's",
+   "true_lift": 0.422,
+   "true_dip": 0.109
+  },
+  {
+   "event_id": "LOW-SBF-2027",
+   "sku_id": "SH-03",
+   "channel": "Lowe's",
+   "true_lift": 0.453,
+   "true_dip": 0.074
+  },
+  {
+   "event_id": "WMT-SBF-2027",
+   "sku_id": "DB-01",
+   "channel": "Walmart",
+   "true_lift": 0.357,
+   "true_dip": 0.097
+  },
+  {
+   "event_id": "WMT-SBF-2027",
+   "sku_id": "DB-02",
+   "channel": "Walmart",
+   "true_lift": 0.373,
+   "true_dip": 0.056
+  },
+  {
+   "event_id": "WMT-SBF-2027",
+   "sku_id": "DB-03",
+   "channel": "Walmart",
+   "true_lift": 0.41,
+   "true_dip": 0.07
+  },
+  {
+   "event_id": "WMT-SBF-2027",
+   "sku_id": "DB-04",
+   "channel": "Walmart",
+   "true_lift": 0.295,
+   "true_dip": 0.06
+  },
+  {
+   "event_id": "WMT-SBF-2027",
+   "sku_id": "PF-01",
+   "channel": "Walmart",
+   "true_lift": 0.717,
+   "true_dip": 0.086
+  },
+  {
+   "event_id": "WMT-SBF-2027",
+   "sku_id": "PF-02",
+   "channel": "Walmart",
+   "true_lift": 0.757,
+   "true_dip": 0.071
+  },
+  {
+   "event_id": "WMT-SBF-2027",
+   "sku_id": "PF-03",
+   "channel": "Walmart",
+   "true_lift": 0.738,
+   "true_dip": 0.06
+  },
+  {
+   "event_id": "WMT-SBF-2027",
+   "sku_id": "SB-01",
+   "channel": "Walmart",
+   "true_lift": 0.635,
+   "true_dip": 0.112
+  },
+  {
+   "event_id": "WMT-SBF-2027",
+   "sku_id": "SB-02",
+   "channel": "Walmart",
+   "true_lift": 0.642,
+   "true_dip": 0.125
+  },
+  {
+   "event_id": "WMT-SBF-2027",
+   "sku_id": "SB-03",
+   "channel": "Walmart",
+   "true_lift": 0.742,
+   "true_dip": 0.15
+  },
+  {
+   "event_id": "WMT-SBF-2027",
+   "sku_id": "SH-01",
+   "channel": "Walmart",
+   "true_lift": 0.527,
+   "true_dip": 0.068
+  },
+  {
+   "event_id": "WMT-SBF-2027",
+   "sku_id": "SH-02",
+   "channel": "Walmart",
+   "true_lift": 0.576,
+   "true_dip": 0.082
+  },
+  {
+   "event_id": "KTR-SPR-2027",
+   "sku_id": "DB-02",
+   "channel": "keter.com",
+   "true_lift": 0.278,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2027",
+   "sku_id": "DB-03",
+   "channel": "keter.com",
+   "true_lift": 0.355,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2027",
+   "sku_id": "DB-04",
+   "channel": "keter.com",
+   "true_lift": 0.305,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2027",
+   "sku_id": "DB-05",
+   "channel": "keter.com",
+   "true_lift": 0.323,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2027",
+   "sku_id": "PF-01",
+   "channel": "keter.com",
+   "true_lift": 0.5,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2027",
+   "sku_id": "PF-03",
+   "channel": "keter.com",
+   "true_lift": 0.491,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2027",
+   "sku_id": "PF-04",
+   "channel": "keter.com",
+   "true_lift": 0.5,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2027",
+   "sku_id": "SB-03",
+   "channel": "keter.com",
+   "true_lift": 0.286,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2027",
+   "sku_id": "SH-02",
+   "channel": "keter.com",
+   "true_lift": 0.25,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-SPR-2027",
+   "sku_id": "SH-03",
+   "channel": "keter.com",
+   "true_lift": 0.258,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "HD-MEM-2027",
+   "sku_id": "DB-02",
+   "channel": "Home Depot",
+   "true_lift": 0.453,
+   "true_dip": 0.133
+  },
+  {
+   "event_id": "HD-MEM-2027",
+   "sku_id": "DB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.453,
+   "true_dip": 0.06
+  },
+  {
+   "event_id": "HD-MEM-2027",
+   "sku_id": "DB-04",
+   "channel": "Home Depot",
+   "true_lift": 0.48,
+   "true_dip": 0.148
+  },
+  {
+   "event_id": "HD-MEM-2027",
+   "sku_id": "DB-05",
+   "channel": "Home Depot",
+   "true_lift": 0.424,
+   "true_dip": 0.114
+  },
+  {
+   "event_id": "HD-MEM-2027",
+   "sku_id": "PF-01",
+   "channel": "Home Depot",
+   "true_lift": 0.268,
+   "true_dip": 0.077
+  },
+  {
+   "event_id": "HD-MEM-2027",
+   "sku_id": "PF-02",
+   "channel": "Home Depot",
+   "true_lift": 0.263,
+   "true_dip": 0.092
+  },
+  {
+   "event_id": "HD-MEM-2027",
+   "sku_id": "PF-03",
+   "channel": "Home Depot",
+   "true_lift": 0.347,
+   "true_dip": 0.087
+  },
+  {
+   "event_id": "HD-MEM-2027",
+   "sku_id": "PF-04",
+   "channel": "Home Depot",
+   "true_lift": 0.264,
+   "true_dip": 0.119
+  },
+  {
+   "event_id": "HD-MEM-2027",
+   "sku_id": "SB-01",
+   "channel": "Home Depot",
+   "true_lift": 0.25,
+   "true_dip": 0.142
+  },
+  {
+   "event_id": "HD-MEM-2027",
+   "sku_id": "SB-03",
+   "channel": "Home Depot",
+   "true_lift": 0.319,
+   "true_dip": 0.104
+  },
+  {
+   "event_id": "HD-MEM-2027",
+   "sku_id": "SH-02",
+   "channel": "Home Depot",
+   "true_lift": 0.376,
+   "true_dip": 0.104
+  },
+  {
+   "event_id": "HD-MEM-2027",
+   "sku_id": "SH-03",
+   "channel": "Home Depot",
+   "true_lift": 0.394,
+   "true_dip": 0.096
+  },
+  {
+   "event_id": "WMT-MEM-2027",
+   "sku_id": "DB-01",
+   "channel": "Walmart",
+   "true_lift": 0.504,
+   "true_dip": 0.146
+  },
+  {
+   "event_id": "WMT-MEM-2027",
+   "sku_id": "DB-02",
+   "channel": "Walmart",
+   "true_lift": 0.538,
+   "true_dip": 0.08
+  },
+  {
+   "event_id": "WMT-MEM-2027",
+   "sku_id": "DB-03",
+   "channel": "Walmart",
+   "true_lift": 0.521,
+   "true_dip": 0.144
+  },
+  {
+   "event_id": "WMT-MEM-2027",
+   "sku_id": "DB-04",
+   "channel": "Walmart",
+   "true_lift": 0.473,
+   "true_dip": 0.056
+  },
+  {
+   "event_id": "WMT-MEM-2027",
+   "sku_id": "PF-01",
+   "channel": "Walmart",
+   "true_lift": 0.482,
+   "true_dip": 0.147
+  },
+  {
+   "event_id": "WMT-MEM-2027",
+   "sku_id": "PF-02",
+   "channel": "Walmart",
+   "true_lift": 0.532,
+   "true_dip": 0.079
+  },
+  {
+   "event_id": "WMT-MEM-2027",
+   "sku_id": "PF-03",
+   "channel": "Walmart",
+   "true_lift": 0.452,
+   "true_dip": 0.137
+  },
+  {
+   "event_id": "WMT-MEM-2027",
+   "sku_id": "SB-01",
+   "channel": "Walmart",
+   "true_lift": 0.481,
+   "true_dip": 0.148
+  },
+  {
+   "event_id": "WMT-MEM-2027",
+   "sku_id": "SB-02",
+   "channel": "Walmart",
+   "true_lift": 0.459,
+   "true_dip": 0.063
+  },
+  {
+   "event_id": "WMT-MEM-2027",
+   "sku_id": "SB-03",
+   "channel": "Walmart",
+   "true_lift": 0.457,
+   "true_dip": 0.104
+  },
+  {
+   "event_id": "WMT-MEM-2027",
+   "sku_id": "SH-01",
+   "channel": "Walmart",
+   "true_lift": 0.382,
+   "true_dip": 0.103
+  },
+  {
+   "event_id": "WMT-MEM-2027",
+   "sku_id": "SH-02",
+   "channel": "Walmart",
+   "true_lift": 0.285,
+   "true_dip": 0.09
+  },
+  {
+   "event_id": "KTR-MEM-2027",
+   "sku_id": "DB-02",
+   "channel": "keter.com",
+   "true_lift": 0.402,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2027",
+   "sku_id": "DB-03",
+   "channel": "keter.com",
+   "true_lift": 0.406,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2027",
+   "sku_id": "DB-04",
+   "channel": "keter.com",
+   "true_lift": 0.366,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2027",
+   "sku_id": "DB-05",
+   "channel": "keter.com",
+   "true_lift": 0.39,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2027",
+   "sku_id": "PF-01",
+   "channel": "keter.com",
+   "true_lift": 0.225,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2027",
+   "sku_id": "PF-03",
+   "channel": "keter.com",
+   "true_lift": 0.231,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2027",
+   "sku_id": "PF-04",
+   "channel": "keter.com",
+   "true_lift": 0.219,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2027",
+   "sku_id": "SB-03",
+   "channel": "keter.com",
+   "true_lift": 0.276,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2027",
+   "sku_id": "SH-02",
+   "channel": "keter.com",
+   "true_lift": 0.2,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "KTR-MEM-2027",
+   "sku_id": "SH-03",
+   "channel": "keter.com",
+   "true_lift": 0.204,
+   "true_dip": 0.0
+  },
+  {
+   "event_id": "AMZ-MEM-2027",
+   "sku_id": "DB-01",
+   "channel": "Amazon",
+   "true_lift": 0.653,
+   "true_dip": 0.069
+  },
+  {
+   "event_id": "AMZ-MEM-2027",
+   "sku_id": "DB-02",
+   "channel": "Amazon",
+   "true_lift": 0.678,
+   "true_dip": 0.098
+  },
+  {
+   "event_id": "AMZ-MEM-2027",
+   "sku_id": "DB-03",
+   "channel": "Amazon",
+   "true_lift": 0.661,
+   "true_dip": 0.119
+  },
+  {
+   "event_id": "AMZ-MEM-2027",
+   "sku_id": "DB-04",
+   "channel": "Amazon",
+   "true_lift": 0.733,
+   "true_dip": 0.09
+  },
+  {
+   "event_id": "AMZ-MEM-2027",
+   "sku_id": "PF-02",
+   "channel": "Amazon",
+   "true_lift": 0.275,
+   "true_dip": 0.097
+  },
+  {
+   "event_id": "AMZ-MEM-2027",
+   "sku_id": "PF-03",
+   "channel": "Amazon",
+   "true_lift": 0.25,
+   "true_dip": 0.096
+  },
+  {
+   "event_id": "AMZ-MEM-2027",
+   "sku_id": "SB-01",
+   "channel": "Amazon",
+   "true_lift": 0.325,
+   "true_dip": 0.141
+  },
+  {
+   "event_id": "AMZ-MEM-2027",
+   "sku_id": "SB-02",
+   "channel": "Amazon",
+   "true_lift": 0.29,
+   "true_dip": 0.077
+  },
+  {
+   "event_id": "AMZ-MEM-2027",
+   "sku_id": "SH-01",
+   "channel": "Amazon",
+   "true_lift": 0.7,
+   "true_dip": 0.123
+  },
+  {
+   "event_id": "LOW-MEM-2027",
+   "sku_id": "DB-01",
+   "channel": "Lowe's",
+   "true_lift": 0.25,
+   "true_dip": 0.092
+  },
+  {
+   "event_id": "LOW-MEM-2027",
+   "sku_id": "DB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.259,
+   "true_dip": 0.13
+  },
+  {
+   "event_id": "LOW-MEM-2027",
+   "sku_id": "DB-04",
+   "channel": "Lowe's",
+   "true_lift": 0.26,
+   "true_dip": 0.059
+  },
+  {
+   "event_id": "LOW-MEM-2027",
+   "sku_id": "DB-05",
+   "channel": "Lowe's",
+   "true_lift": 0.262,
+   "true_dip": 0.118
+  },
+  {
+   "event_id": "LOW-MEM-2027",
+   "sku_id": "PF-01",
+   "channel": "Lowe's",
+   "true_lift": 0.664,
+   "true_dip": 0.102
+  },
+  {
+   "event_id": "LOW-MEM-2027",
+   "sku_id": "PF-02",
+   "channel": "Lowe's",
+   "true_lift": 0.711,
+   "true_dip": 0.128
+  },
+  {
+   "event_id": "LOW-MEM-2027",
+   "sku_id": "PF-04",
+   "channel": "Lowe's",
+   "true_lift": 0.725,
+   "true_dip": 0.14
+  },
+  {
+   "event_id": "LOW-MEM-2027",
+   "sku_id": "SB-02",
+   "channel": "Lowe's",
+   "true_lift": 0.66,
+   "true_dip": 0.06
+  },
+  {
+   "event_id": "LOW-MEM-2027",
+   "sku_id": "SB-03",
+   "channel": "Lowe's",
+   "true_lift": 0.747,
+   "true_dip": 0.052
+  },
+  {
+   "event_id": "LOW-MEM-2027",
+   "sku_id": "SH-01",
+   "channel": "Lowe's",
+   "true_lift": 0.563,
+   "true_dip": 0.068
+  },
+  {
+   "event_id": "LOW-MEM-2027",
+   "sku_id": "SH-02",
+   "channel": "Lowe's",
+   "true_lift": 0.61,
+   "true_dip": 0.141
+  },
+  {
+   "event_id": "LOW-MEM-2027",
+   "sku_id": "SH-03",
+   "channel": "Lowe's",
+   "true_lift": 0.506,
+   "true_dip": 0.123
+  }
+ ],
+ "over_planned": {
+  "sku_id": "DB-04",
+  "channel": "Home Depot"
+ },
+ "biased_channel": {
+  "channel": "Walmart",
+  "bias": 0.15
+ },
+ "intermittent_pairs": [
+  {
+   "sku_id": "DB-05",
+   "channel": "Amazon"
+  },
+  {
+   "sku_id": "SH-03",
+   "channel": "Amazon"
+  },
+  {
+   "sku_id": "PF-04",
+   "channel": "Amazon"
+  }
+ ],
+ "direct_channel": {
+  "channel": "keter.com",
+  "sku_ids": [
+   "DB-02",
+   "DB-03",
+   "DB-04",
+   "DB-05",
+   "SH-02",
+   "SH-03",
+   "PF-01",
+   "PF-03",
+   "PF-04",
+   "SB-03"
+  ],
+  "true_dip": 0.0
+ },
+ "shortage_pairs": [
+  {
+   "sku_id": "DB-04",
+   "channel": "Home Depot",
+   "first_short_week": "2027-05-24",
+   "recovery_week": "2027-06-14"
+  },
+  {
+   "sku_id": "SH-01",
+   "channel": "Lowe's",
+   "first_short_week": "2027-04-05",
+   "recovery_week": "2027-05-03"
+  },
+  {
+   "sku_id": "PF-02",
+   "channel": "Walmart",
+   "first_short_week": "2027-05-03",
+   "recovery_week": "2027-05-31"
+  },
+  {
+   "sku_id": "SB-01",
+   "channel": "Amazon",
+   "first_short_week": "2027-01-18",
+   "recovery_week": "2027-02-15"
+  },
+  {
+   "sku_id": "DB-02",
+   "channel": "Amazon",
+   "first_short_week": "2027-06-07",
+   "recovery_week": "2027-06-21"
+  },
+  {
+   "sku_id": "PF-01",
+   "channel": "keter.com",
+   "first_short_week": "2027-04-12",
+   "recovery_week": "2027-05-10"
+  }
+ ],
+ "expected_horizon_demand": [
+  {
+   "sku_id": "DB-01",
+   "channel": "Amazon",
+   "units": [
+    50.18,
+    50.26,
+    50.36,
+    50.55,
+    50.93,
+    51.71,
+    53.37,
+    56.8,
+    63.69,
+    76.4,
+    96.66,
+    122.41,
+    147.15,
+    165.3,
+    176.18,
+    181.93,
+    184.8,
+    186.21,
+    186.9,
+    187.25,
+    187.43,
+    187.5,
+    309.89,
+    174.39,
+    186.93,
+    186.18
+   ]
+  },
+  {
+   "sku_id": "DB-01",
+   "channel": "Lowe's",
+   "units": [
+    61.35,
+    61.44,
+    61.55,
+    61.77,
+    62.24,
+    63.24,
+    65.37,
+    69.81,
+    78.71,
+    95.17,
+    121.4,
+    154.73,
+    186.73,
+    345.96,
+    369.02,
+    219.53,
+    235.22,
+    236.96,
+    237.79,
+    238.17,
+    238.33,
+    238.35,
+    297.8,
+    216.07,
+    237.4,
+    236.36
+   ]
+  },
+  {
+   "sku_id": "DB-01",
+   "channel": "Walmart",
+   "units": [
+    74.38,
+    74.43,
+    74.5,
+    74.68,
+    75.09,
+    75.99,
+    77.95,
+    82.06,
+    90.35,
+    105.67,
+    130.11,
+    161.14,
+    190.91,
+    288.6,
+    306.18,
+    209.86,
+    235.69,
+    237.2,
+    237.86,
+    238.11,
+    238.14,
+    358.03,
+    357.72,
+    202.81,
+    236.85,
+    235.78
+   ]
+  },
+  {
+   "sku_id": "DB-02",
+   "channel": "Amazon",
+   "units": [
+    42.28,
+    42.34,
+    42.41,
+    42.54,
+    42.82,
+    43.4,
+    44.62,
+    47.16,
+    52.26,
+    61.68,
+    76.69,
+    95.76,
+    114.08,
+    127.52,
+    135.55,
+    139.79,
+    141.89,
+    142.91,
+    143.4,
+    143.64,
+    143.75,
+    143.77,
+    241.18,
+    129.52,
+    143.29,
+    142.71
+   ]
+  },
+  {
+   "sku_id": "DB-02",
+   "channel": "Home Depot",
+   "units": [
+    56.71,
+    56.72,
+    56.75,
+    56.87,
+    57.2,
+    57.97,
+    59.68,
+    63.32,
+    70.67,
+    84.3,
+    106.03,
+    133.6,
+    160.01,
+    234.31,
+    249.2,
+    175.33,
+    199.34,
+    200.54,
+    200.99,
+    201.08,
+    200.97,
+    291.7,
+    291.23,
+    173.38,
+    199.28,
+    198.2
+   ]
+  },
+  {
+   "sku_id": "DB-02",
+   "channel": "Walmart",
+   "units": [
+    52.73,
+    52.76,
+    52.81,
+    52.94,
+    53.25,
+    53.96,
+    55.51,
+    58.79,
+    65.41,
+    77.66,
+    97.19,
+    121.99,
+    145.76,
+    223.98,
+    238.13,
+    168.79,
+    181.37,
+    182.53,
+    183.01,
+    183.15,
+    183.13,
+    281.47,
+    281.13,
+    167.85,
+    181.9,
+    180.99
+   ]
+  },
+  {
+   "sku_id": "DB-02",
+   "channel": "keter.com",
+   "units": [
+    7.81,
+    7.81,
+    7.81,
+    7.83,
+    7.87,
+    7.97,
+    8.18,
+    8.64,
+    9.56,
+    11.27,
+    14.0,
+    17.46,
+    20.77,
+    23.19,
+    31.47,
+    32.42,
+    25.72,
+    25.87,
+    25.93,
+    25.95,
+    25.94,
+    36.33,
+    36.28,
+    25.82,
+    25.74,
+    25.61
+   ]
+  },
+  {
+   "sku_id": "DB-03",
+   "channel": "Amazon",
+   "units": [
+    54.03,
+    54.13,
+    54.23,
+    54.43,
+    54.85,
+    55.73,
+    57.58,
+    61.43,
+    69.15,
+    83.41,
+    106.15,
+    135.04,
+    162.79,
+    183.14,
+    195.32,
+    201.76,
+    204.95,
+    206.5,
+    207.26,
+    207.63,
+    207.81,
+    207.86,
+    345.17,
+    182.9,
+    207.16,
+    206.29
+   ]
+  },
+  {
+   "sku_id": "DB-03",
+   "channel": "Home Depot",
+   "units": [
+    81.72,
+    81.85,
+    81.99,
+    82.25,
+    82.79,
+    83.89,
+    86.21,
+    91.04,
+    100.7,
+    118.53,
+    146.95,
+    183.07,
+    217.77,
+    310.6,
+    330.07,
+    252.68,
+    270.56,
+    272.53,
+    273.5,
+    273.99,
+    274.23,
+    398.6,
+    398.54,
+    257.61,
+    273.52,
+    272.47
+   ]
+  },
+  {
+   "sku_id": "DB-03",
+   "channel": "Lowe's",
+   "units": [
+    78.65,
+    78.84,
+    79.05,
+    79.38,
+    79.96,
+    81.09,
+    83.39,
+    88.08,
+    97.41,
+    114.6,
+    141.98,
+    176.8,
+    210.32,
+    388.95,
+    413.61,
+    236.26,
+    262.05,
+    264.19,
+    265.37,
+    266.09,
+    266.58,
+    266.92,
+    336.32,
+    232.43,
+    266.89,
+    266.11
+   ]
+  },
+  {
+   "sku_id": "DB-03",
+   "channel": "Walmart",
+   "units": [
+    60.13,
+    60.14,
+    60.16,
+    60.27,
+    60.57,
+    61.28,
+    62.86,
+    66.22,
+    73.02,
+    85.62,
+    105.71,
+    131.22,
+    155.66,
+    244.6,
+    259.47,
+    176.21,
+    192.05,
+    193.17,
+    193.59,
+    193.67,
+    193.58,
+    294.13,
+    293.69,
+    164.92,
+    192.03,
+    191.03
+   ]
+  },
+  {
+   "sku_id": "DB-03",
+   "channel": "keter.com",
+   "units": [
+    12.86,
+    12.89,
+    12.93,
+    12.99,
+    13.09,
+    13.31,
+    13.75,
+    14.66,
+    16.48,
+    19.82,
+    25.14,
+    31.92,
+    38.44,
+    43.24,
+    62.51,
+    64.61,
+    48.48,
+    48.89,
+    49.12,
+    49.25,
+    49.34,
+    69.45,
+    69.5,
+    49.43,
+    49.37,
+    49.22
+   ]
+  },
+  {
+   "sku_id": "DB-04",
+   "channel": "Amazon",
+   "units": [
+    75.0,
+    75.19,
+    75.41,
+    75.74,
+    76.33,
+    77.47,
+    79.8,
+    84.56,
+    94.03,
+    111.47,
+    139.25,
+    174.58,
+    208.61,
+    233.68,
+    248.82,
+    256.96,
+    261.15,
+    263.34,
+    264.56,
+    265.3,
+    265.81,
+    266.17,
+    461.66,
+    242.46,
+    266.18,
+    265.4
+   ]
+  },
+  {
+   "sku_id": "DB-04",
+   "channel": "Home Depot",
+   "units": [
+    120.68,
+    120.88,
+    121.11,
+    121.54,
+    122.42,
+    124.24,
+    128.07,
+    136.03,
+    151.99,
+    181.45,
+    228.41,
+    288.09,
+    345.42,
+    493.65,
+    525.74,
+    371.47,
+    432.63,
+    435.87,
+    437.47,
+    438.27,
+    438.67,
+    649.46,
+    649.34,
+    373.48,
+    437.47,
+    435.72
+   ]
+  },
+  {
+   "sku_id": "DB-04",
+   "channel": "Lowe's",
+   "units": [
+    74.35,
+    74.44,
+    74.55,
+    74.8,
+    75.34,
+    76.52,
+    79.04,
+    84.33,
+    94.97,
+    114.64,
+    146.0,
+    185.83,
+    224.05,
+    422.65,
+    450.61,
+    242.76,
+    281.71,
+    283.7,
+    284.6,
+    284.97,
+    285.08,
+    285.01,
+    358.85,
+    267.6,
+    283.63,
+    282.3
+   ]
+  },
+  {
+   "sku_id": "DB-04",
+   "channel": "Walmart",
+   "units": [
+    98.53,
+    98.76,
+    99.02,
+    99.45,
+    100.26,
+    101.88,
+    105.24,
+    112.17,
+    126.0,
+    151.51,
+    192.16,
+    243.86,
+    293.59,
+    427.56,
+    456.06,
+    342.1,
+    369.91,
+    372.94,
+    374.55,
+    375.47,
+    376.05,
+    554.44,
+    554.68,
+    355.38,
+    375.91,
+    374.61
+   ]
+  },
+  {
+   "sku_id": "DB-04",
+   "channel": "keter.com",
+   "units": [
+    21.02,
+    21.06,
+    21.11,
+    21.19,
+    21.35,
+    21.68,
+    22.39,
+    23.86,
+    26.79,
+    32.21,
+    40.85,
+    51.82,
+    62.37,
+    70.11,
+    97.55,
+    100.76,
+    78.44,
+    79.04,
+    79.34,
+    79.5,
+    79.58,
+    108.75,
+    108.74,
+    79.54,
+    79.38,
+    79.07
+   ]
+  },
+  {
+   "sku_id": "DB-05",
+   "channel": "Amazon",
+   "units": [
+    3.46,
+    3.46,
+    3.46,
+    3.47,
+    3.49,
+    3.54,
+    3.63,
+    3.83,
+    4.23,
+    4.97,
+    6.16,
+    7.66,
+    9.1,
+    10.15,
+    10.78,
+    11.11,
+    11.27,
+    11.34,
+    11.38,
+    11.39,
+    11.4,
+    11.4,
+    11.39,
+    11.37,
+    11.34,
+    11.29
+   ]
+  },
+  {
+   "sku_id": "DB-05",
+   "channel": "Home Depot",
+   "units": [
+    38.59,
+    38.6,
+    38.63,
+    38.71,
+    38.92,
+    39.41,
+    40.48,
+    42.75,
+    47.34,
+    55.83,
+    69.38,
+    86.58,
+    103.06,
+    157.22,
+    166.96,
+    113.46,
+    127.69,
+    128.47,
+    128.78,
+    128.86,
+    128.83,
+    183.3,
+    183.06,
+    113.67,
+    127.89,
+    127.24
+   ]
+  },
+  {
+   "sku_id": "DB-05",
+   "channel": "Lowe's",
+   "units": [
+    32.19,
+    32.25,
+    32.32,
+    32.45,
+    32.69,
+    33.17,
+    34.18,
+    36.26,
+    40.42,
+    48.09,
+    60.32,
+    75.86,
+    90.81,
+    168.36,
+    179.27,
+    96.23,
+    113.67,
+    114.56,
+    115.02,
+    115.27,
+    115.42,
+    115.5,
+    145.79,
+    101.84,
+    115.28,
+    114.87
+   ]
+  },
+  {
+   "sku_id": "DB-05",
+   "channel": "keter.com",
+   "units": [
+    6.94,
+    6.96,
+    6.98,
+    7.0,
+    7.06,
+    7.16,
+    7.37,
+    7.79,
+    8.65,
+    10.23,
+    12.74,
+    15.94,
+    19.01,
+    21.27,
+    29.95,
+    30.91,
+    23.73,
+    23.92,
+    24.02,
+    24.08,
+    24.12,
+    33.56,
+    33.57,
+    24.15,
+    24.12,
+    24.04
+   ]
+  },
+  {
+   "sku_id": "PF-01",
+   "channel": "Home Depot",
+   "units": [
+    137.34,
+    137.67,
+    138.03,
+    138.61,
+    139.68,
+    141.8,
+    146.14,
+    155.06,
+    172.84,
+    205.6,
+    257.8,
+    324.19,
+    388.07,
+    557.36,
+    593.65,
+    414.95,
+    486.36,
+    490.34,
+    492.49,
+    493.76,
+    494.58,
+    627.82,
+    628.19,
+    457.22,
+    494.75,
+    493.17
+   ]
+  },
+  {
+   "sku_id": "PF-01",
+   "channel": "Lowe's",
+   "units": [
+    89.25,
+    89.45,
+    89.69,
+    90.08,
+    90.84,
+    92.37,
+    95.54,
+    102.1,
+    115.2,
+    139.37,
+    177.89,
+    226.87,
+    273.98,
+    412.93,
+    440.8,
+    293.9,
+    346.19,
+    349.03,
+    350.52,
+    351.37,
+    351.88,
+    352.19,
+    586.24,
+    316.25,
+    351.63,
+    350.37
+   ]
+  },
+  {
+   "sku_id": "PF-01",
+   "channel": "Walmart",
+   "units": [
+    94.52,
+    94.65,
+    94.8,
+    95.12,
+    95.82,
+    97.33,
+    100.56,
+    107.34,
+    120.95,
+    146.13,
+    186.25,
+    237.23,
+    286.15,
+    552.81,
+    589.49,
+    324.05,
+    360.03,
+    362.62,
+    363.8,
+    364.3,
+    364.47,
+    540.06,
+    539.7,
+    310.2,
+    362.73,
+    361.06
+   ]
+  },
+  {
+   "sku_id": "PF-01",
+   "channel": "keter.com",
+   "units": [
+    17.19,
+    17.2,
+    17.21,
+    17.26,
+    17.37,
+    17.63,
+    18.19,
+    19.39,
+    21.8,
+    26.27,
+    33.39,
+    42.43,
+    51.09,
+    57.41,
+    91.75,
+    94.67,
+    64.04,
+    64.45,
+    64.62,
+    64.66,
+    64.64,
+    79.12,
+    79.01,
+    64.37,
+    64.16,
+    63.82
+   ]
+  },
+  {
+   "sku_id": "PF-02",
+   "channel": "Amazon",
+   "units": [
+    52.95,
+    52.99,
+    53.04,
+    53.18,
+    53.49,
+    54.18,
+    55.68,
+    58.84,
+    65.2,
+    76.96,
+    95.72,
+    119.54,
+    142.39,
+    159.1,
+    169.04,
+    174.23,
+    176.74,
+    177.89,
+    178.39,
+    178.57,
+    178.59,
+    178.52,
+    227.39,
+    160.78,
+    177.57,
+    176.74
+   ]
+  },
+  {
+   "sku_id": "PF-02",
+   "channel": "Home Depot",
+   "units": [
+    87.57,
+    87.6,
+    87.65,
+    87.87,
+    88.44,
+    89.76,
+    92.68,
+    98.88,
+    111.42,
+    134.64,
+    171.65,
+    218.64,
+    263.63,
+    388.64,
+    414.1,
+    291.68,
+    330.64,
+    332.7,
+    333.47,
+    333.62,
+    333.45,
+    420.69,
+    420.01,
+    301.25,
+    330.6,
+    328.77
+   ]
+  },
+  {
+   "sku_id": "PF-02",
+   "channel": "Lowe's",
+   "units": [
+    64.27,
+    64.33,
+    64.41,
+    64.6,
+    65.02,
+    65.95,
+    67.96,
+    72.2,
+    80.72,
+    96.48,
+    121.61,
+    153.52,
+    184.13,
+    272.61,
+    290.2,
+    197.56,
+    230.2,
+    231.76,
+    232.44,
+    232.7,
+    232.74,
+    232.65,
+    397.71,
+    202.36,
+    231.43,
+    230.33
+   ]
+  },
+  {
+   "sku_id": "PF-02",
+   "channel": "Walmart",
+   "units": [
+    91.63,
+    91.68,
+    91.74,
+    91.97,
+    92.55,
+    93.9,
+    96.86,
+    103.14,
+    115.82,
+    139.31,
+    176.77,
+    224.31,
+    269.86,
+    532.53,
+    567.12,
+    309.33,
+    337.81,
+    339.94,
+    340.76,
+    340.95,
+    340.83,
+    521.64,
+    520.87,
+    312.44,
+    338.1,
+    336.28
+   ]
+  },
+  {
+   "sku_id": "PF-03",
+   "channel": "Amazon",
+   "units": [
+    30.36,
+    30.38,
+    30.4,
+    30.48,
+    30.68,
+    31.13,
+    32.1,
+    34.17,
+    38.33,
+    46.03,
+    58.31,
+    73.91,
+    88.85,
+    99.77,
+    106.24,
+    109.6,
+    111.21,
+    111.93,
+    112.22,
+    112.31,
+    112.28,
+    112.2,
+    140.07,
+    101.09,
+    111.47,
+    110.9
+   ]
+  },
+  {
+   "sku_id": "PF-03",
+   "channel": "Home Depot",
+   "units": [
+    53.1,
+    53.19,
+    53.28,
+    53.46,
+    53.81,
+    54.53,
+    56.06,
+    59.22,
+    65.56,
+    77.25,
+    95.89,
+    119.58,
+    142.33,
+    198.79,
+    211.29,
+    160.73,
+    176.97,
+    178.27,
+    178.91,
+    179.23,
+    179.4,
+    241.74,
+    241.71,
+    163.7,
+    178.95,
+    178.26
+   ]
+  },
+  {
+   "sku_id": "PF-03",
+   "channel": "Walmart",
+   "units": [
+    59.15,
+    59.3,
+    59.46,
+    59.72,
+    60.19,
+    61.11,
+    62.97,
+    66.79,
+    74.38,
+    88.37,
+    110.67,
+    139.03,
+    166.33,
+    324.02,
+    345.11,
+    192.79,
+    208.44,
+    210.18,
+    211.14,
+    211.72,
+    212.11,
+    308.38,
+    308.62,
+    183.44,
+    212.34,
+    211.7
+   ]
+  },
+  {
+   "sku_id": "PF-03",
+   "channel": "keter.com",
+   "units": [
+    9.56,
+    9.57,
+    9.59,
+    9.62,
+    9.68,
+    9.81,
+    10.09,
+    10.66,
+    11.8,
+    13.91,
+    17.28,
+    21.56,
+    25.66,
+    28.68,
+    45.45,
+    46.87,
+    31.91,
+    32.14,
+    32.25,
+    32.31,
+    32.34,
+    39.82,
+    39.81,
+    32.31,
+    32.25,
+    32.12
+   ]
+  },
+  {
+   "sku_id": "PF-04",
+   "channel": "Amazon",
+   "units": [
+    4.86,
+    4.87,
+    4.88,
+    4.9,
+    4.94,
+    5.0,
+    5.14,
+    5.42,
+    5.98,
+    7.0,
+    8.64,
+    10.72,
+    12.72,
+    14.2,
+    15.09,
+    15.56,
+    15.8,
+    15.93,
+    15.99,
+    16.03,
+    16.06,
+    16.08,
+    16.08,
+    16.08,
+    16.06,
+    16.01
+   ]
+  },
+  {
+   "sku_id": "PF-04",
+   "channel": "Home Depot",
+   "units": [
+    29.24,
+    29.26,
+    29.29,
+    29.37,
+    29.57,
+    30.02,
+    30.99,
+    33.05,
+    37.18,
+    44.83,
+    57.03,
+    72.52,
+    87.37,
+    129.25,
+    137.74,
+    94.3,
+    109.63,
+    110.37,
+    110.67,
+    110.77,
+    110.77,
+    139.92,
+    139.76,
+    97.23,
+    110.03,
+    109.47
+   ]
+  },
+  {
+   "sku_id": "PF-04",
+   "channel": "Lowe's",
+   "units": [
+    26.11,
+    26.16,
+    26.23,
+    26.34,
+    26.54,
+    26.95,
+    27.78,
+    29.5,
+    32.94,
+    39.28,
+    49.37,
+    62.21,
+    74.57,
+    108.58,
+    115.67,
+    83.02,
+    93.52,
+    94.28,
+    94.67,
+    94.9,
+    95.05,
+    95.14,
+    164.18,
+    81.83,
+    95.01,
+    94.69
+   ]
+  },
+  {
+   "sku_id": "PF-04",
+   "channel": "keter.com",
+   "units": [
+    5.07,
+    5.08,
+    5.1,
+    5.11,
+    5.15,
+    5.22,
+    5.37,
+    5.68,
+    6.3,
+    7.43,
+    9.25,
+    11.55,
+    13.77,
+    15.39,
+    24.56,
+    25.34,
+    17.16,
+    17.29,
+    17.36,
+    17.4,
+    17.42,
+    21.25,
+    21.25,
+    17.43,
+    17.4,
+    17.34
+   ]
+  },
+  {
+   "sku_id": "SB-01",
+   "channel": "Amazon",
+   "units": [
+    133.91,
+    170.68,
+    176.94,
+    173.08,
+    161.54,
+    148.87,
+    139.88,
+    135.28,
+    133.48,
+    132.88,
+    132.65,
+    132.51,
+    132.38,
+    132.25,
+    132.13,
+    132.0,
+    131.87,
+    131.75,
+    131.62,
+    131.49,
+    131.37,
+    131.24,
+    173.73,
+    112.52,
+    130.86,
+    130.74
+   ]
+  },
+  {
+   "sku_id": "SB-01",
+   "channel": "Home Depot",
+   "units": [
+    308.6,
+    377.74,
+    389.56,
+    382.36,
+    360.71,
+    336.91,
+    320.03,
+    311.41,
+    308.06,
+    306.97,
+    306.57,
+    306.33,
+    306.12,
+    419.72,
+    419.43,
+    283.2,
+    305.3,
+    305.09,
+    304.89,
+    304.68,
+    304.48,
+    380.34,
+    380.08,
+    260.71,
+    303.66,
+    303.45
+   ]
+  },
+  {
+   "sku_id": "SB-01",
+   "channel": "Walmart",
+   "units": [
+    349.11,
+    455.91,
+    474.87,
+    464.56,
+    431.95,
+    395.9,
+    370.45,
+    357.73,
+    353.15,
+    352.06,
+    352.06,
+    352.3,
+    352.58,
+    576.94,
+    577.42,
+    313.87,
+    353.75,
+    354.04,
+    354.33,
+    354.62,
+    354.91,
+    526.06,
+    526.5,
+    303.14,
+    356.09,
+    356.38
+   ]
+  },
+  {
+   "sku_id": "SB-02",
+   "channel": "Amazon",
+   "units": [
+    157.69,
+    212.11,
+    221.74,
+    216.45,
+    199.8,
+    181.39,
+    168.39,
+    161.88,
+    159.52,
+    158.94,
+    158.9,
+    159.0,
+    159.11,
+    159.23,
+    159.35,
+    159.47,
+    159.59,
+    159.71,
+    159.83,
+    159.95,
+    160.07,
+    160.19,
+    206.8,
+    148.08,
+    160.55,
+    160.67
+   ]
+  },
+  {
+   "sku_id": "SB-02",
+   "channel": "Lowe's",
+   "units": [
+    167.74,
+    213.04,
+    220.92,
+    216.36,
+    202.34,
+    186.9,
+    175.96,
+    170.44,
+    168.36,
+    167.77,
+    167.63,
+    167.59,
+    167.58,
+    227.05,
+    227.03,
+    145.59,
+    167.52,
+    167.51,
+    167.49,
+    167.48,
+    167.46,
+    167.45,
+    277.95,
+    157.38,
+    167.41,
+    167.4
+   ]
+  },
+  {
+   "sku_id": "SB-02",
+   "channel": "Walmart",
+   "units": [
+    263.05,
+    356.36,
+    372.64,
+    363.29,
+    334.46,
+    302.68,
+    280.19,
+    268.84,
+    264.6,
+    263.4,
+    263.15,
+    263.11,
+    263.11,
+    432.03,
+    432.04,
+    230.23,
+    263.13,
+    263.13,
+    263.14,
+    263.14,
+    263.15,
+    383.94,
+    383.94,
+    246.58,
+    263.16,
+    263.17
+   ]
+  },
+  {
+   "sku_id": "SB-03",
+   "channel": "Home Depot",
+   "units": [
+    212.31,
+    279.68,
+    291.64,
+    285.13,
+    264.54,
+    241.79,
+    225.72,
+    217.69,
+    214.8,
+    214.1,
+    214.09,
+    214.23,
+    214.41,
+    277.67,
+    277.9,
+    196.23,
+    215.11,
+    215.29,
+    215.46,
+    215.64,
+    215.82,
+    284.9,
+    285.13,
+    193.85,
+    216.53,
+    216.7
+   ]
+  },
+  {
+   "sku_id": "SB-03",
+   "channel": "Lowe's",
+   "units": [
+    134.07,
+    162.73,
+    167.87,
+    165.17,
+    156.5,
+    146.91,
+    140.15,
+    136.8,
+    135.63,
+    135.4,
+    135.46,
+    135.58,
+    135.72,
+    174.57,
+    174.75,
+    126.74,
+    136.27,
+    136.41,
+    136.55,
+    136.69,
+    136.83,
+    136.97,
+    239.52,
+    130.11,
+    137.38,
+    137.52
+   ]
+  },
+  {
+   "sku_id": "SB-03",
+   "channel": "Walmart",
+   "units": [
+    143.29,
+    182.55,
+    189.41,
+    185.49,
+    173.38,
+    160.03,
+    150.58,
+    145.82,
+    144.05,
+    143.56,
+    143.47,
+    143.47,
+    143.48,
+    249.97,
+    250.0,
+    122.0,
+    143.54,
+    143.56,
+    143.58,
+    143.59,
+    143.61,
+    209.26,
+    209.28,
+    128.71,
+    143.67,
+    143.69
+   ]
+  },
+  {
+   "sku_id": "SB-03",
+   "channel": "keter.com",
+   "units": [
+    23.24,
+    30.9,
+    32.22,
+    31.42,
+    29.03,
+    26.41,
+    24.54,
+    23.6,
+    23.23,
+    23.12,
+    23.08,
+    23.06,
+    23.04,
+    23.03,
+    29.59,
+    29.57,
+    22.98,
+    22.96,
+    22.94,
+    22.93,
+    22.91,
+    29.21,
+    29.19,
+    22.86,
+    22.84,
+    22.83
+   ]
+  },
+  {
+   "sku_id": "SH-01",
+   "channel": "Amazon",
+   "units": [
+    30.09,
+    30.16,
+    30.23,
+    30.35,
+    30.58,
+    31.03,
+    31.94,
+    33.81,
+    37.54,
+    44.41,
+    55.36,
+    69.29,
+    82.69,
+    92.55,
+    98.49,
+    101.67,
+    103.3,
+    104.13,
+    104.58,
+    104.85,
+    105.02,
+    105.13,
+    178.83,
+    92.24,
+    105.05,
+    104.72
+   ]
+  },
+  {
+   "sku_id": "SH-01",
+   "channel": "Lowe's",
+   "units": [
+    22.98,
+    22.99,
+    23.01,
+    23.06,
+    23.18,
+    23.45,
+    24.05,
+    25.32,
+    27.88,
+    32.62,
+    40.18,
+    49.78,
+    58.98,
+    90.27,
+    95.76,
+    61.65,
+    72.76,
+    73.21,
+    73.4,
+    73.45,
+    73.45,
+    73.4,
+    114.59,
+    68.2,
+    72.97,
+    72.62
+   ]
+  },
+  {
+   "sku_id": "SH-01",
+   "channel": "Walmart",
+   "units": [
+    29.67,
+    29.69,
+    29.71,
+    29.8,
+    29.99,
+    30.44,
+    31.43,
+    33.5,
+    37.69,
+    45.44,
+    57.79,
+    73.47,
+    88.51,
+    151.91,
+    161.86,
+    101.95,
+    111.01,
+    111.74,
+    112.03,
+    112.12,
+    112.1,
+    154.81,
+    154.61,
+    100.15,
+    111.3,
+    110.72
+   ]
+  },
+  {
+   "sku_id": "SH-02",
+   "channel": "Home Depot",
+   "units": [
+    37.59,
+    37.66,
+    37.73,
+    37.86,
+    38.11,
+    38.61,
+    39.65,
+    41.81,
+    46.12,
+    54.07,
+    66.73,
+    82.83,
+    98.31,
+    181.19,
+    192.46,
+    108.48,
+    121.95,
+    122.86,
+    123.32,
+    123.58,
+    123.72,
+    170.34,
+    170.36,
+    110.87,
+    123.53,
+    123.09
+   ]
+  },
+  {
+   "sku_id": "SH-02",
+   "channel": "Lowe's",
+   "units": [
+    18.31,
+    18.33,
+    18.35,
+    18.39,
+    18.5,
+    18.74,
+    19.26,
+    20.34,
+    22.53,
+    26.56,
+    33.0,
+    41.17,
+    49.01,
+    77.84,
+    82.7,
+    53.41,
+    60.81,
+    61.22,
+    61.4,
+    61.47,
+    61.48,
+    61.46,
+    98.88,
+    52.68,
+    61.16,
+    60.88
+   ]
+  },
+  {
+   "sku_id": "SH-02",
+   "channel": "Walmart",
+   "units": [
+    22.15,
+    22.16,
+    22.17,
+    22.22,
+    22.34,
+    22.62,
+    23.24,
+    24.56,
+    27.22,
+    32.16,
+    40.03,
+    50.02,
+    59.6,
+    104.93,
+    111.45,
+    66.89,
+    73.88,
+    74.33,
+    74.5,
+    74.54,
+    74.51,
+    95.65,
+    95.52,
+    67.5,
+    73.93,
+    73.55
+   ]
+  },
+  {
+   "sku_id": "SH-02",
+   "channel": "keter.com",
+   "units": [
+    5.76,
+    5.77,
+    5.77,
+    5.79,
+    5.83,
+    5.92,
+    6.1,
+    6.5,
+    7.3,
+    8.77,
+    11.12,
+    14.11,
+    16.97,
+    19.06,
+    25.38,
+    26.2,
+    21.27,
+    21.41,
+    21.48,
+    21.5,
+    21.5,
+    25.78,
+    25.76,
+    21.43,
+    21.37,
+    21.26
+   ]
+  },
+  {
+   "sku_id": "SH-03",
+   "channel": "Amazon",
+   "units": [
+    3.64,
+    3.65,
+    3.65,
+    3.66,
+    3.69,
+    3.73,
+    3.84,
+    4.05,
+    4.48,
+    5.27,
+    6.52,
+    8.12,
+    9.65,
+    10.78,
+    11.45,
+    11.8,
+    11.98,
+    12.06,
+    12.1,
+    12.12,
+    12.13,
+    12.13,
+    12.13,
+    12.12,
+    12.09,
+    12.04
+   ]
+  },
+  {
+   "sku_id": "SH-03",
+   "channel": "Home Depot",
+   "units": [
+    24.88,
+    24.91,
+    24.96,
+    25.04,
+    25.22,
+    25.59,
+    26.38,
+    28.02,
+    31.32,
+    37.41,
+    47.11,
+    59.45,
+    71.29,
+    131.64,
+    140.18,
+    78.93,
+    89.25,
+    89.9,
+    90.21,
+    90.36,
+    90.42,
+    126.07,
+    126.02,
+    81.63,
+    90.1,
+    89.72
+   ]
+  },
+  {
+   "sku_id": "SH-03",
+   "channel": "Lowe's",
+   "units": [
+    14.15,
+    14.17,
+    14.19,
+    14.24,
+    14.35,
+    14.56,
+    15.03,
+    15.99,
+    17.93,
+    21.51,
+    27.22,
+    34.48,
+    41.45,
+    67.64,
+    72.08,
+    47.42,
+    52.01,
+    52.39,
+    52.57,
+    52.65,
+    52.68,
+    52.69,
+    79.32,
+    46.14,
+    52.48,
+    52.26
+   ]
+  },
+  {
+   "sku_id": "SH-03",
+   "channel": "keter.com",
+   "units": [
+    4.1,
+    4.11,
+    4.11,
+    4.13,
+    4.16,
+    4.23,
+    4.37,
+    4.66,
+    5.26,
+    6.36,
+    8.12,
+    10.35,
+    12.49,
+    14.05,
+    18.85,
+    19.47,
+    15.72,
+    15.83,
+    15.88,
+    15.9,
+    15.91,
+    19.15,
+    19.14,
+    15.87,
+    15.83,
+    15.76
+   ]
+  }
+ ],
+ "short_builds": [
+  "DB-02",
+  "DB-04",
+  "SH-03"
+ ],
+ "overstock_pairs": [
+  {
+   "sku_id": "SH-02",
+   "channel": "Lowe's",
+   "oversized_po_week": "2027-06-07"
+  },
+  {
+   "sku_id": "SB-03",
+   "channel": "Home Depot",
+   "oversized_po_week": "2027-02-22"
+  }
+ ]
+}

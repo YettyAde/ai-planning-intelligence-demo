@@ -1,0 +1,59 @@
+sku_id,channel,on_hand_units,safety_stock_units
+DB-01,Lowe's,370,86
+DB-01,Walmart,696,89
+DB-01,Amazon,357,66
+DB-02,Home Depot,437,110
+DB-02,Walmart,470,103
+DB-02,Amazon,213,77
+DB-03,Home Depot,811,143
+DB-03,Lowe's,502,138
+DB-03,Walmart,450,103
+DB-03,Amazon,352,102
+DB-04,Home Depot,996,210
+DB-04,Lowe's,479,136
+DB-04,Walmart,751,180
+DB-04,Amazon,740,124
+DB-05,Home Depot,286,63
+DB-05,Lowe's,205,56
+DB-05,Amazon,22,6
+SH-01,Lowe's,163,43
+SH-01,Walmart,202,65
+SH-01,Amazon,234,59
+SH-02,Home Depot,309,47
+SH-02,Lowe's,129,23
+SH-02,Walmart,209,28
+SH-03,Home Depot,222,48
+SH-03,Lowe's,93,27
+SH-03,Amazon,36,6
+PF-01,Home Depot,1323,196
+PF-01,Lowe's,552,139
+PF-01,Walmart,700,153
+PF-02,Home Depot,623,118
+PF-02,Lowe's,456,84
+PF-02,Walmart,551,130
+PF-02,Amazon,494,62
+PF-03,Home Depot,456,86
+PF-03,Walmart,592,106
+PF-03,Amazon,227,51
+PF-04,Home Depot,266,62
+PF-04,Lowe's,175,54
+PF-04,Amazon,38,9
+SB-01,Home Depot,2726,246
+SB-01,Walmart,2304,297
+SB-01,Amazon,551,104
+SB-02,Lowe's,1311,137
+SB-02,Walmart,1783,224
+SB-02,Amazon,1689,127
+SB-03,Home Depot,1405,175
+SB-03,Lowe's,1015,110
+SB-03,Walmart,927,121
+DB-02,keter.com,79,15
+DB-03,keter.com,86,26
+DB-04,keter.com,160,38
+DB-05,keter.com,69,12
+SH-02,keter.com,56,8
+SH-03,keter.com,27,8
+PF-01,keter.com,139,27
+PF-03,keter.com,72,16
+PF-04,keter.com,41,11
+SB-03,keter.com,155,19
